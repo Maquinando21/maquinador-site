@@ -23,6 +23,21 @@
     ? n.toLocaleString('pt-BR', { style:'currency', currency:'BRL' })
     : '—';
 
+  // Faixa de preço: mostra como "R$ X a R$ Y" com ±12% arredondado por escala.
+  // Pra ferramentas baratinhas (< R$ 50) mantém preço exato pra não ficar esquisito.
+  function priceRange(n){
+    if (typeof n !== 'number' || Number.isNaN(n)) return '—';
+    if (n < 50) return fmtBR(n);
+    const step = n < 200 ? 10 : n < 2000 ? 50 : n < 10000 ? 100 : 500;
+    const round = (v, s, mode) => {
+      const r = v / s;
+      return (mode === 'down' ? Math.floor(r) : Math.ceil(r)) * s;
+    };
+    const lo = round(n * 0.88, step, 'down');
+    const hi = round(n * 1.12, step, 'up');
+    return `${fmtBR(lo)} a ${fmtBR(hi)}`;
+  }
+
   const srcLabel = s => ({mercadolivre:'Mercado Livre', shopee:'Shopee', aliexpress:'AliExpress', outros:'Loja Oficial'}[s] || s);
   const srcClass = s => ({mercadolivre:'ml', shopee:'shopee', aliexpress:'aliexpress'}[s] || '');
 
@@ -133,7 +148,7 @@
     title.href = p.link_afiliado || '#';
     buy.href = p.link_afiliado || '#';
     buy.textContent = 'Ver Oferta →';
-    price.textContent = fmtBR(p.preco);
+    price.textContent = priceRange(p.preco);
     badge.textContent = srcLabel(p.fonte);
     badge.className = 'src-badge ' + srcClass(p.fonte);
 
