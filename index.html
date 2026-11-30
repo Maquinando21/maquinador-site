@@ -17,17 +17,11 @@
   <link rel="apple-touch-icon" href="assets/img/favicon.png" />
   <link rel="stylesheet" href="assets/css/styles.css" />
 
-  <!-- ============================================================
-       GOOGLE ANALYTICS 4
-       COMO ATIVAR:
-       1. Entre em https://analytics.google.com e crie uma propriedade
-       2. Copie o ID de medição (formato G-XXXXXXXXXX)
-       3. Troque G-XXXXXXXXXX nas DUAS linhas abaixo pelo seu ID
-       4. Descomente o bloco (apague o <!-- da linha de cima e o --> da de baixo)
-       Os eventos de clique em produto já estão programados no app.js
-       e começam a funcionar sozinhos assim que o ID estiver aqui.
-       ============================================================ -->
-  <!--
+  <!-- GOOGLE ANALYTICS 4 - desativado.
+       Para ligar: troque G-XXXXXXXXXX pelo ID de medicao do Analytics nas duas
+       linhas abaixo e apague as duas linhas marcadas com APAGUE ESTA LINHA.
+       Os eventos de clique em produto ja estao prontos no app.js. -->
+  <!-- APAGUE ESTA LINHA
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -35,7 +29,7 @@
     gtag('js', new Date());
     gtag('config', 'G-XXXXXXXXXX');
   </script>
-  -->
+  APAGUE ESTA LINHA -->
 </head>
 <body>
 
@@ -97,20 +91,20 @@
       <button type="button" class="start-tier" data-max="300">
         <span class="tier-label">Começando do zero</span>
         <span class="tier-price">Até R$ 300</span>
-        <p>Ferramenta de uso imediato que já paga pequenos serviços. Dá pra atender vizinho e conhecido no fim de semana enquanto junta pro próximo passo.</p>
+        <p>Ferramenta de uso imediato, pra atender os primeiros serviços no fim de semana.</p>
         <span class="tier-cta">Ver o que cabe aqui →</span>
       </button>
       <button type="button" class="start-tier featured" data-min="300" data-max="1500">
         <span class="tier-badge">Mais procurado</span>
         <span class="tier-label">Levando a sério</span>
         <span class="tier-price">R$ 300 a R$ 1.500</span>
-        <p>Equipamento que aguenta uso diário e permite cobrar preço de profissional. É a faixa onde a maioria começa a tirar renda de verdade.</p>
+        <p>Equipamento que aguenta uso diário e já permite cobrar preço de profissional.</p>
         <span class="tier-cta">Ver o que cabe aqui →</span>
       </button>
       <button type="button" class="start-tier" data-min="1500" data-max="15000">
         <span class="tier-label">Montando o negócio</span>
         <span class="tier-price">R$ 1.500 a R$ 15 mil</span>
-        <p>Máquina de produção, pra quem já tem clientela e quer escalar. Aqui vale fazer a conta de quanto tempo leva pra pagar o investimento.</p>
+        <p>Máquina de produção, pra quem já tem clientela e quer escalar.</p>
         <span class="tier-cta">Ver o que cabe aqui →</span>
       </button>
     </div>
@@ -132,7 +126,7 @@
   <!-- SEÇÃO 2: OS MAIS VENDIDOS (carrossel horizontal) -->
   <section class="container section-block">
     <header class="section-head">
-      <h2>Os Mais Vendidos — Seção Maquinando a Riqueza</h2>
+      <h2>Máquinas em Destaque</h2>
       <button type="button" class="see-all" data-grupo="maquinas">Ver todas →</button>
     </header>
     <div class="carousel-wrap">
@@ -140,26 +134,6 @@
       <div id="gridMaisVendidos" class="carousel" aria-live="polite"></div>
       <button class="carousel-btn carousel-next" type="button" data-target="gridMaisVendidos" aria-label="Próximo">›</button>
     </div>
-  </section>
-
-  <!-- DOIS GRANDES BLOCOS (filtram por grupo) -->
-  <section class="big-cats container">
-    <a class="big-cat" href="#grupo=ferramentas" data-grupo="ferramentas">
-      <svg class="big-cat-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.7 18.6L14.9 11.8a5 5 0 0 0-6.4-6.4l3.4 3.4-1.4 3.6-3.6 1.4-3.4-3.4a5 5 0 0 0 6.4 6.4l6.8 6.8a1 1 0 0 0 1.4 0l3.6-3.6a1 1 0 0 0 0-1.4z"/></svg>
-      <div>
-        <h3>Ferramentas</h3>
-        <p>Tudo o que você precisa para seus projetos</p>
-      </div>
-      <span class="big-cat-arrow">→</span>
-    </a>
-    <a class="big-cat" href="#grupo=maquinas" data-grupo="maquinas">
-      <svg class="big-cat-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.4 7.4 0 0 0 .1-1 7.4 7.4 0 0 0-.1-1l2.1-1.6-2-3.4-2.5 1a7.3 7.3 0 0 0-1.7-1l-.4-2.6h-4l-.4 2.6a7.3 7.3 0 0 0-1.7 1l-2.5-1-2 3.4L6.5 11a7.4 7.4 0 0 0 0 2l-2.1 1.6 2 3.4 2.5-1c.5.4 1.1.7 1.7 1l.4 2.6h4l.4-2.6c.6-.3 1.2-.6 1.7-1l2.5 1 2-3.4L19.4 13zM12 15.5A3.5 3.5 0 1 1 15.5 12 3.5 3.5 0 0 1 12 15.5z"/></svg>
-      <div>
-        <h3>Máquinas</h3>
-        <p>Equipamentos para produzir e lucrar mais</p>
-      </div>
-      <span class="big-cat-arrow">→</span>
-    </a>
   </section>
 
   <!-- CONTEÚDO COMPLETO COM FILTROS -->
@@ -195,21 +169,6 @@
         </div>
       </div>
 
-      <div class="filter-block">
-        <h3>Fonte</h3>
-        <ul class="src-list">
-          <li><label><input type="checkbox" value="mercadolivre" class="src-chk" checked> Mercado Livre</label></li>
-          <li><label><input type="checkbox" value="shopee" class="src-chk" checked> Shopee</label></li>
-          <li><label><input type="checkbox" value="aliexpress" class="src-chk" checked> AliExpress</label></li>
-          <li><label><input type="checkbox" value="outros" class="src-chk" checked> Outros</label></li>
-        </ul>
-      </div>
-
-      <div class="filter-block">
-        <h3>Favoritos</h3>
-        <label><input type="checkbox" id="onlyFavs"> Mostrar só favoritos ♥</label>
-      </div>
-
       <button id="clearFilters" class="btn-clear">Limpar filtros</button>
     </aside>
 
@@ -230,39 +189,34 @@
       <h2>Equipamentos Industriais</h2>
       <span class="muted">Sob cotação com o vendedor</span>
     </header>
-    <p class="industrial-note">
-      Máquinas de porte industrial que aparecem nos vídeos. Aqui a compra não é por impulso: envolve cotação, frete dedicado, instalação e normalmente financiamento. Use os links para falar com o vendedor e pedir proposta.
-    </p>
     <div id="gridIndustriais" class="grid" aria-live="polite"></div>
   </section>
 
   <!-- COMO EU ESCOLHO -->
   <section class="container criteria-wrap">
     <h2>Como eu escolho o que entra aqui</h2>
-    <p class="criteria-lede">Nem toda máquina que existe presta, e nem toda máquina que presta cabe no bolso de quem está começando. Estes são os filtros que uso antes de colocar qualquer coisa nesta lista.</p>
     <div class="criteria-grid">
       <div class="criterion">
         <span class="criterion-n">1</span>
         <h3>Apareceu no canal</h3>
-        <p>Tudo aqui passou primeiro pela pesquisa que faço pros vídeos. Não coloco produto que nunca estudei só porque paga comissão boa.</p>
+        <p>Nada entra só porque paga comissão boa.</p>
       </div>
       <div class="criterion">
         <span class="criterion-n">2</span>
         <h3>Vendedor com reputação</h3>
-        <p>Dou preferência a anúncio de vendedor estabelecido no marketplace, com histórico de vendas e avaliação consistente.</p>
+        <p>Histórico de vendas e avaliação consistente.</p>
       </div>
       <div class="criterion">
         <span class="criterion-n">3</span>
         <h3>Peça e assistência no Brasil</h3>
-        <p>Máquina importada sem reposição vira peso de papel quando quebra. Prefiro o que tem suporte por aqui.</p>
+        <p>Máquina sem reposição vira peso de papel.</p>
       </div>
       <div class="criterion">
         <span class="criterion-n">4</span>
         <h3>O investimento tem que voltar</h3>
-        <p>Equipamento caro demais pro serviço que faz não entra. A conta precisa fechar pra quem está começando do zero.</p>
+        <p>A conta precisa fechar pra quem começa do zero.</p>
       </div>
     </div>
-    <p class="criteria-foot">Não recebo para indicar produto específico e nenhum fabricante escolhe o que aparece aqui. O que eu ganho é a comissão do marketplace quando você compra pelo link — a mesma, independente de qual produto você escolher.</p>
   </section>
 
   <!-- PERGUNTAS FREQUENTES -->
@@ -271,26 +225,21 @@
     <div class="faq">
       <details>
         <summary>Por que os links são de afiliado?</summary>
-        <p>Porque é assim que este site se paga. Quando você compra por um link daqui, o Mercado Livre ou a Shopee me paga uma comissão — e você paga exatamente o mesmo preço que pagaria entrando direto no site deles. Nada é acrescentado ao seu valor. Se preferir, pode pesquisar o produto direto no marketplace; a indicação continua valendo.</p>
+        <p>É assim que o site se paga: o Mercado Livre ou a Shopee me paga uma comissão e <strong>você paga exatamente o mesmo preço</strong> que pagaria entrando direto no site deles.</p>
       </details>
       <details>
         <summary>O preço mostrado é o preço real?</summary>
-        <p>Mostro uma faixa, não um valor fixo, justamente porque preço de marketplace muda o tempo todo — às vezes no mesmo dia. A faixa indica a ordem de grandeza que o produto costuma custar. <strong>O preço que vale é o que aparecer na página do vendedor</strong> quando você clicar. Confira sempre antes de fechar.</p>
+        <p>Mostro uma faixa porque preço de marketplace muda o tempo todo. <strong>O preço que vale é o da página do vendedor</strong> quando você clicar.</p>
       </details>
       <details>
         <summary>E se eu tiver problema com a compra?</summary>
-        <p>A compra, o pagamento, a entrega, a nota fiscal, a garantia e a troca são de responsabilidade do vendedor e do marketplace onde você comprou. Este site não vende nada e não tem acesso ao seu pedido. Em caso de problema, acione o suporte do Mercado Livre ou da Shopee — os dois têm política de proteção ao comprador.</p>
+        <p>Compra, entrega, garantia e troca são do vendedor e do marketplace. Em caso de problema, acione o suporte do Mercado Livre ou da Shopee — os dois protegem o comprador.</p>
       </details>
       <details>
         <summary>Vocês testam as máquinas?</summary>
-        <p>Não. Seria desonesto dizer que sim. O que faço é pesquisa: comparo modelos, leio avaliação de quem comprou, verifico reputação do vendedor e estudo o retorno que o equipamento pode dar. Quando um produto aparece em vídeo, a análise que dou é baseada nessa pesquisa — não em uso próprio prolongado.</p>
+        <p>Não. Seria desonesto dizer que sim. O que faço é pesquisa: comparo modelos, leio avaliação de quem comprou e verifico a reputação do vendedor.</p>
       </details>
     </div>
-  </section>
-
-  <section class="container about" id="sobre">
-    <h2>Sobre o Maquinando a Riqueza</h2>
-    <p>O Maquinando a Riqueza é um canal focado em mostrar máquinas e ferramentas que ajudam pessoas comuns a construir uma fonte de renda extra. Este site é uma vitrine complementar: todos os botões levam ao anúncio original no Mercado Livre, Shopee ou loja parceira. A compra, pagamento e entrega acontecem diretamente no site do vendedor.</p>
   </section>
 
 </main>
@@ -302,31 +251,14 @@
       <p class="tagline"><strong>Trabalhe Melhor.</strong><br><span class="y">Conquiste Mais!</span></p>
     </div>
 
-    <ul class="trust-seals">
-      <li>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l9 4v6c0 5-3.9 9.7-9 11-5.1-1.3-9-6-9-11V5l9-4z"/></svg>
-        <span>Escolha as Melhores<br>Ofertas</span>
-      </li>
-      <li>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h4V10H3zm7 0h4V4h-4zm7 0h4v-8h-4z"/></svg>
-        <span>Invista em Suas<br>Ideias</span>
-      </li>
-      <li>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 21h10v-2H7zM12 2a5 5 0 0 0-3 9c.5.4.8 1 .9 1.6l.2 2.4h3.8l.2-2.4c.1-.6.4-1.2.9-1.6A5 5 0 0 0 12 2z"/></svg>
-        <span>Construa Sua<br>Liberdade Financeira</span>
-      </li>
-    </ul>
   </div>
 
   <div class="container footer-legal">
     <nav>
-      <a href="#sobre">Sobre</a>
+      <a href="https://www.youtube.com/@MaquinandoaRiqueza" target="_blank" rel="noopener">Canal no YouTube</a>
       <a href="privacidade.html">Política de Privacidade</a>
     </nav>
-    <p class="disclosure">
-      Este site contém links de afiliado. Podemos receber comissão por compras feitas pelos links, sem custo extra pra você. As compras são feitas diretamente no Mercado Livre, Shopee ou loja parceira.
-    </p>
-    <p class="copy">© <span id="yr"></span> Maquinando a Riqueza. Todos os direitos reservados.</p>
+    <p class="copy">© <span id="yr"></span> Maquinando a Riqueza</p>
   </div>
 </footer>
 
@@ -335,9 +267,6 @@
 <!-- Card template -->
 <template id="cardTpl">
   <article class="card" data-id="">
-    <button class="fav" aria-label="Favoritar" type="button">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6c-2.5 4.5-9.5 9-9.5 9z"/></svg>
-    </button>
     <a class="card-img" target="_blank" rel="sponsored nofollow noopener">
       <img loading="lazy" alt="" />
     </a>

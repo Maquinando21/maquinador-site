@@ -1,5 +1,4 @@
 (() => {
-  const FAV_KEY = 'mar_favs_v1';
   // Acima deste valor o produto sai da vitrine principal e vai pra seção
   // "Equipamentos Industriais". Motivo: o cookie de afiliado do Mercado Livre
   // dura 24h e compra industrial leva semanas — não converte nessa janela.
@@ -12,13 +11,8 @@
     activeGrupo: 'todos', // 'todos' | 'ferramentas' | 'maquinas'
     priceMin: null,
     priceMax: null,
-    sources: new Set(['mercadolivre','shopee','aliexpress','outros']),
     search: '',
-    onlyFavs: false,
-    favs: new Set(),
   };
-
-  try { state.favs = new Set(JSON.parse(localStorage.getItem(FAV_KEY) || '[]')); } catch(e){}
 
   const $ = s => document.querySelector(s);
   const $$ = s => [...document.querySelectorAll(s)];
@@ -146,10 +140,8 @@
       if (isIndustrial(p) && !q) return false;
       if (state.activeGrupo !== 'todos' && p.grupo !== state.activeGrupo) return false;
       if (state.activeCat !== 'todas' && p.categoria !== state.activeCat) return false;
-      if (!state.sources.has(p.fonte)) return false;
       if (state.priceMin != null && (p.preco == null || p.preco < state.priceMin)) return false;
       if (state.priceMax != null && (p.preco == null || p.preco > state.priceMax)) return false;
-      if (state.onlyFavs && !state.favs.has(p.id)) return false;
       if (q && !p.nome.toLowerCase().includes(q)) return false;
       return true;
     });
@@ -165,7 +157,6 @@
     const buy = node.querySelector('.btn-buy');
     const price = node.querySelector('.price');
     const badge = node.querySelector('.src-badge');
-    const fav = node.querySelector('.fav');
 
     img.src = p.imagem || 'assets/img/placeholder.svg';
     img.alt = p.nome;
@@ -175,17 +166,13 @@
     buy.href = p.link_afiliado || '#';
     buy.textContent = 'Ver Oferta →';
     price.textContent = priceRange(p.preco);
+    // A nota editorial só aparece na vitrine principal e nos industriais.
+    // Nos carrosséis o card é estreito e o texto deixava tudo pesado.
     const note = node.querySelector('.card-note');
-    if (note && p.nota) { note.textContent = p.nota; note.hidden = false; }
+    const mostraNota = origem === 'vitrine' || origem === 'industriais';
+    if (note && p.nota && mostraNota) { note.textContent = p.nota; note.hidden = false; }
     badge.textContent = srcLabel(p.fonte);
     badge.className = 'src-badge ' + srcClass(p.fonte);
-
-    if (state.favs.has(p.id)) fav.classList.add('on');
-    fav.addEventListener('click', e => {
-      e.preventDefault();
-      e.stopPropagation();
-      toggleFav(p.id, fav);
-    });
 
     // Qualquer caminho até o anúncio conta como clique no produto
     [buy, title, imgA].forEach(el => {
@@ -291,13 +278,6 @@
     items.forEach(p => grid.appendChild(buildCard(p, 'industriais')));
   }
 
-  function toggleFav(id, el){
-    if (state.favs.has(id)) { state.favs.delete(id); el.classList.remove('on'); }
-    else { state.favs.add(id); el.classList.add('on'); }
-    try { localStorage.setItem(FAV_KEY, JSON.stringify([...state.favs])); } catch(e){}
-    if (state.onlyFavs) renderGrid();
-  }
-
   function wireUI(){
     // Busca - funciona com cada tecla digitada
     const qInput = $('#q');
@@ -325,18 +305,6 @@
       renderGrid();
     });
 
-    // Fontes
-    $$('.src-chk').forEach(c => c.addEventListener('change', () => {
-      state.sources = new Set($$('.src-chk').filter(x => x.checked).map(x => x.value));
-      renderGrid();
-    }));
-
-    // Favoritos
-    $('#onlyFavs').addEventListener('change', e => {
-      state.onlyFavs = e.target.checked;
-      renderGrid();
-    });
-
     // Grupo (Ferramentas / Máquinas / Todos)
     $$('input[name=grupof]').forEach(r => r.addEventListener('change', () => {
       state.activeGrupo = r.value;
@@ -351,14 +319,10 @@
       state.activeCat = 'todas';
       state.activeGrupo = 'todos';
       state.priceMin = state.priceMax = null;
-      state.sources = new Set(['mercadolivre','shopee','aliexpress','outros']);
-      state.onlyFavs = false;
       state.search = '';
       qInput.value = '';
       $('#priceMin').value = '';
       $('#priceMax').value = '';
-      $$('.src-chk').forEach(c => c.checked = true);
-      $('#onlyFavs').checked = false;
       syncCatUI();
       renderGrid();
       updateShopTitle();
@@ -408,7 +372,7 @@
       setTimeout(processScroll, 80);
     }, {passive:true});
 
-    // Big-cats + Ver todas: filtra grupo e scroll pro grid principal
+    // "Ver todas": filtra o grupo e leva pro grid principal
     const goToGrupo = grupo => {
       state.activeGrupo = grupo;
       state.activeCat = 'todas';
@@ -420,14 +384,6 @@
       location.hash = 'grupo=' + grupo;
       document.getElementById('ofertas')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
     };
-    $$('.big-cat').forEach(el => {
-      el.addEventListener('click', e => {
-        const grupo = el.dataset.grupo;
-        if (!grupo) return;
-        e.preventDefault();
-        goToGrupo(grupo);
-      });
-    });
     $$('.see-all').forEach(el => {
       el.addEventListener('click', e => {
         const grupo = el.dataset.grupo;
