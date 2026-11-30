@@ -100,6 +100,83 @@ button{font:inherit;cursor:pointer}
   max-width:72ch;
 }
 
+/* ============== POR ONDE COMEÇAR ============== */
+.start-wrap{margin:34px auto 0}
+.start-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.start-tier{
+  position:relative;text-align:left;
+  background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:20px;cursor:pointer;font:inherit;
+  display:flex;flex-direction:column;gap:4px;
+  transition:transform .15s,box-shadow .15s,border-color .15s;
+}
+.start-tier:hover{transform:translateY(-3px);box-shadow:var(--shadow-gold);border-color:var(--gold-2)}
+.start-tier.featured{border:2px solid var(--gold);background:var(--bg-soft)}
+.tier-badge{
+  position:absolute;top:-10px;left:20px;
+  background:var(--gold);color:#000;
+  font-size:11px;font-weight:800;letter-spacing:.04em;
+  text-transform:uppercase;padding:3px 10px;border-radius:999px;
+}
+.tier-label{font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;font-weight:600}
+.tier-price{font-size:22px;font-weight:800;color:var(--ink);line-height:1.2}
+.start-tier p{margin:6px 0 0;font-size:14px;line-height:1.5;color:#444;flex:1}
+.tier-cta{margin-top:14px;font-size:14px;font-weight:700;color:var(--gold-dark)}
+.start-tier:hover .tier-cta{color:var(--ink)}
+
+/* ============== COMO EU ESCOLHO ============== */
+.criteria-wrap{margin:44px auto 0}
+.criteria-wrap h2{font-size:24px;font-weight:800;margin:0 0 8px}
+.criteria-lede{margin:0 0 20px;color:#444;max-width:70ch;font-size:15px;line-height:1.6}
+.criteria-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.criterion{
+  background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);padding:18px 20px;
+  display:flex;flex-direction:column;gap:2px;
+}
+.criterion-n{
+  display:grid;place-items:center;
+  width:28px;height:28px;border-radius:50%;
+  background:var(--gold);color:#000;
+  font-weight:800;font-size:14px;margin-bottom:8px;
+}
+.criterion h3{margin:0;font-size:16px;font-weight:700;color:var(--ink)}
+.criterion p{margin:4px 0 0;font-size:14px;line-height:1.5;color:var(--muted)}
+.criteria-foot{
+  margin:18px 0 0;padding:14px 18px;
+  background:var(--gold-soft);border-left:4px solid var(--gold);
+  border-radius:var(--radius-sm);
+  font-size:14px;line-height:1.55;color:#444;
+}
+
+/* ============== FAQ ============== */
+.faq-wrap{margin:44px auto 0}
+.faq-wrap h2{font-size:24px;font-weight:800;margin:0 0 16px}
+.faq{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:last-child{border-bottom:none}
+.faq summary{
+  padding:16px 20px;cursor:pointer;
+  font-weight:700;font-size:15px;color:var(--ink);
+  list-style:none;display:flex;align-items:center;gap:10px;
+  transition:background .15s;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{
+  content:"+";flex:0 0 auto;
+  display:grid;place-items:center;
+  width:22px;height:22px;border-radius:50%;
+  background:var(--gold);color:#000;
+  font-weight:800;font-size:15px;line-height:1;
+}
+.faq details[open] summary::before{content:"−"}
+.faq summary:hover{background:var(--bg-soft)}
+.faq details p{
+  margin:0;padding:0 20px 18px 52px;
+  font-size:14px;line-height:1.6;color:#444;
+}
+
 /* ============== SECTION BLOCKS ============== */
 .section-block{margin:30px auto 10px}
 .section-head{display:flex;align-items:baseline;justify-content:space-between;margin:0 0 14px;gap:12px;flex-wrap:wrap}
@@ -171,7 +248,12 @@ button{font:inherit;cursor:pointer}
 .card-title{margin:0;font-size:15px;line-height:1.25;font-weight:600;min-height:38px}
 .card-title a{color:var(--ink)}
 .card-title a:hover{text-decoration:underline}
-.price-row{display:flex;flex-direction:column;gap:2px;margin:4px 0 10px}
+.card-note{
+  margin:6px 0 0;font-size:12.5px;line-height:1.45;
+  color:var(--muted);
+  padding-left:9px;border-left:2px solid var(--gold);
+}
+.price-row{display:flex;flex-direction:column;gap:2px;margin:8px 0 10px}
 .price{font-size:20px;font-weight:800;color:#111}
 .price-date{font-size:11px;color:var(--muted)}
 .btn-buy{display:block;width:100%;background:var(--gold);color:#000;font-weight:700;text-align:center;padding:10px 12px;border-radius:999px;font-size:14px;margin-top:auto;box-shadow:0 2px 6px rgba(232,185,35,.3);transition:background .15s, transform .1s}
@@ -224,6 +306,11 @@ button{font:inherit;cursor:pointer}
   .footer-brand{justify-content:center}
   .trust-seals{grid-template-columns:1fr;gap:10px}
   .grid{grid-template-columns:repeat(2,1fr);gap:10px}
+  .start-grid{grid-template-columns:1fr;gap:14px}
+  .start-tier.featured{order:-1}
+  .criteria-grid{grid-template-columns:1fr}
+  .faq summary{font-size:14px;padding:14px 16px}
+  .faq details p{padding:0 16px 16px 48px;font-size:13.5px}
   .author-card{flex-wrap:wrap;gap:12px;padding:14px 16px}
   .author-avatar{width:52px;height:52px;flex:0 0 52px}
   .author-info{flex:1 1 60%}

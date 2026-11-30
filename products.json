@@ -1,100 +1,811 @@
 {
   "ultima_atualizacao": "17/11/2026",
   "categorias": [
-    { "slug": "ferramentas-eletricas",     "nome": "Ferramentas Elétricas",      "grupo": "ferramentas" },
-    { "slug": "alimentacao-bebidas",       "nome": "Alimentação e Bebidas",       "grupo": "maquinas" },
-    { "slug": "impressao-personalizacao",  "nome": "Impressão e Personalização",  "grupo": "maquinas" },
-    { "slug": "reciclagem",                "nome": "Reciclagem",                  "grupo": "maquinas" },
-    { "slug": "oficina-automotivo",        "nome": "Oficina e Automotivo",        "grupo": "maquinas" },
-    { "slug": "agro-rural",                "nome": "Agro e Rural",                "grupo": "maquinas" },
-    { "slug": "construcao-reforma",        "nome": "Construção e Reforma",        "grupo": "maquinas" },
-    { "slug": "serralheria-marcenaria",    "nome": "Serralheria e Marcenaria",    "grupo": "maquinas" },
-    { "slug": "costura-textil",            "nome": "Costura e Têxtil",            "grupo": "maquinas" },
-    { "slug": "beleza-estetica",           "nome": "Beleza e Estética",           "grupo": "maquinas" },
-    { "slug": "limpeza-servicos",          "nome": "Limpeza e Serviços",          "grupo": "maquinas" }
+    {
+      "slug": "ferramentas-eletricas",
+      "nome": "Ferramentas Elétricas",
+      "grupo": "ferramentas"
+    },
+    {
+      "slug": "alimentacao-bebidas",
+      "nome": "Alimentação e Bebidas",
+      "grupo": "maquinas"
+    },
+    {
+      "slug": "impressao-personalizacao",
+      "nome": "Impressão e Personalização",
+      "grupo": "maquinas"
+    },
+    {
+      "slug": "reciclagem",
+      "nome": "Reciclagem",
+      "grupo": "maquinas"
+    },
+    {
+      "slug": "oficina-automotivo",
+      "nome": "Oficina e Automotivo",
+      "grupo": "maquinas"
+    },
+    {
+      "slug": "agro-rural",
+      "nome": "Agro e Rural",
+      "grupo": "maquinas"
+    },
+    {
+      "slug": "construcao-reforma",
+      "nome": "Construção e Reforma",
+      "grupo": "maquinas"
+    },
+    {
+      "slug": "serralheria-marcenaria",
+      "nome": "Serralheria e Marcenaria",
+      "grupo": "maquinas"
+    },
+    {
+      "slug": "costura-textil",
+      "nome": "Costura e Têxtil",
+      "grupo": "maquinas"
+    },
+    {
+      "slug": "beleza-estetica",
+      "nome": "Beleza e Estética",
+      "grupo": "maquinas"
+    },
+    {
+      "slug": "limpeza-servicos",
+      "nome": "Limpeza e Serviços",
+      "grupo": "maquinas"
+    }
   ],
   "products": [
-    { "id": "ml-001", "nome": "Parafusadeira e Furadeira WF12K3.2 Bateria 12V WAP", "categoria": "ferramentas-eletricas", "preco": 196.43, "preco_data": "10/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_804305-MLA119589286173_102026-E.webp", "link_afiliado": "https://meli.la/2RNv55v", "fonte": "mercadolivre" },
-    { "id": "ml-002", "nome": "Esmerilhadeira Angular 115mm BLACK+DECKER 11000Rpm G720 820W", "categoria": "ferramentas-eletricas", "preco": 284.90, "preco_data": "10/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_636198-MLA99454385366_112025-E.webp", "link_afiliado": "https://meli.la/2bnxjfB", "fonte": "mercadolivre" },
-    { "id": "ml-003", "nome": "Lixadeira Profissional Orbital Bosch Professional GSS 140 Azul", "categoria": "ferramentas-eletricas", "preco": 255.99, "preco_data": "10/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_910271-MLA116702565379_082026-E.webp", "link_afiliado": "https://meli.la/2vypLVi", "fonte": "mercadolivre" },
-    { "id": "ml-004", "nome": "Serra Circular 7.1/4\" Para Madeira 1100W 220V Profissional", "categoria": "ferramentas-eletricas", "preco": 265.90, "preco_data": "10/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_892711-MLB116047190340_092026-E.webp", "link_afiliado": "https://meli.la/2Dt4DR6", "fonte": "mercadolivre" },
-
-    { "id": "ml-005", "nome": "Máquina Fabricadora de Gelo Turbo Ice Mg1500 13kg Portátil", "categoria": "alimentacao-bebidas", "preco": 519.90, "preco_data": "10/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_923094-MLA109787276087_032026-E.webp", "link_afiliado": "https://meli.la/2Ani5dG", "fonte": "mercadolivre" },
-    { "id": "ml-006", "nome": "Máquina Vending de Bolinha Dupla + Pedestal + Bolinhas", "categoria": "alimentacao-bebidas", "preco": 2300.00, "preco_data": "10/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_657490-MLB92773543849_092025-E.webp", "link_afiliado": "https://meli.la/1rqsD5t", "fonte": "mercadolivre" },
-    { "id": "ml-007", "nome": "Máquina de Algodão Doce Profissional Inovamaq AD-43", "categoria": "alimentacao-bebidas", "preco": 1131.45, "preco_data": "10/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_801372-MLB89166604386_082025-E.webp", "link_afiliado": "https://meli.la/1sAmDfQ", "fonte": "mercadolivre" },
-    { "id": "ml-008", "nome": "Encapsulador de Cápsulas Manual Semiautomático 100 Furos", "categoria": "alimentacao-bebidas", "preco": 125.13, "preco_data": "10/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_912020-MLB100036262191_122025-E.webp", "link_afiliado": "https://meli.la/1cuArDX", "fonte": "mercadolivre" },
-
-    { "id": "ml-009", "nome": "Impressora 3D Creality K2 Combo com CFS Multicolor 600 mm/s", "categoria": "impressao-personalizacao", "preco": 5699.05, "preco_data": "10/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_808946-MLA115893142988_092026-E.webp", "link_afiliado": "https://meli.la/1ynAqeW", "fonte": "mercadolivre" },
-    { "id": "ml-010", "nome": "Prensa Sublimadora de Caneca Importway Cilíndrica 220V", "categoria": "impressao-personalizacao", "preco": 364.90, "preco_data": "10/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_767424-MLA99434328268_112025-E.webp", "link_afiliado": "https://meli.la/2hAnHEV", "fonte": "mercadolivre" },
-    { "id": "ml-011", "nome": "Prensa Térmica Plana Sublimação Maqmei 40x60 V2", "categoria": "impressao-personalizacao", "preco": 2140.54, "preco_data": "10/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_692916-MLA99982193327_112025-E.webp", "link_afiliado": "https://meli.la/2xgsTL4", "fonte": "mercadolivre" },
-    { "id": "ml-012", "nome": "Ankisub Máquina Gravadora e Cortadora a Laser 5,5W CNC 40x40cm", "categoria": "impressao-personalizacao", "preco": 1130.00, "preco_data": "10/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_853274-MLA119399315519_102026-E.webp", "link_afiliado": "https://meli.la/1kek2EH", "fonte": "mercadolivre" },
-
-    { "id": "ml-013", "nome": "Peletizadora W1000 Até 1000kg com Motor 380V", "categoria": "reciclagem", "preco": 49919.99, "preco_data": "10/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_831071-MLB114679607612_082026-E.webp", "link_afiliado": "https://meli.la/2yF6a37", "fonte": "mercadolivre" },
-    { "id": "ml-014", "nome": "Briquetadeira de Carvão 250 kg/h", "categoria": "reciclagem", "preco": 12000.00, "preco_data": "10/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_920770-MLB120717511057_112026-E.webp", "link_afiliado": "https://meli.la/13Q15V3", "fonte": "mercadolivre" },
-    { "id": "ml-015", "nome": "Trituradora Profissional de Plásticos — Precious Plastic", "categoria": "reciclagem", "preco": 32720.00, "preco_data": "10/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_656665-MLB118852328753_102026-E.webp", "link_afiliado": "https://meli.la/2JShXfe", "fonte": "mercadolivre" },
-    { "id": "ml-016", "nome": "Prensa Hidráulica Industrial 23 Ton Brave Bull", "categoria": "reciclagem", "preco": 1163.03, "preco_data": "10/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_728565-MLB112555486037_062026-E.webp", "link_afiliado": "https://meli.la/1cwmxia", "fonte": "mercadolivre" },
-
-    { "id": "ml-017", "nome": "Politriz Angular Automotiva 7\" 1200W Profissional BPA1200", "categoria": "oficina-automotivo", "preco": 264.90, "preco_data": "10/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_640239-MLA116828282460_092026-E.webp", "link_afiliado": "https://meli.la/1tMqmA6", "fonte": "mercadolivre" },
-    { "id": "ml-018", "nome": "Máquina de Solda Inversora MMA Masteryang 200ITD 200A Sem Gás", "categoria": "oficina-automotivo", "preco": 515.96, "preco_data": "10/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_868733-MLA96898399190_112025-E.webp", "link_afiliado": "https://meli.la/1B3BFCB", "fonte": "mercadolivre" },
-    { "id": "ml-019", "nome": "Vulcanizadora Para Pneu com Câmara V-300/C Emeb", "categoria": "oficina-automotivo", "preco": 784.40, "preco_data": "10/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_941171-MLA104250778300_012026-E.webp", "link_afiliado": "https://meli.la/1DicR9G", "fonte": "mercadolivre" },
-    { "id": "ml-020", "nome": "Solda Ponto Bateria Lítio 18650 Pulso Duplo 10.000W com Pedal", "categoria": "oficina-automotivo", "preco": 589.00, "preco_data": "10/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_781484-MLB116272671549_082026-E.webp", "link_afiliado": "https://meli.la/18XrZfP", "fonte": "mercadolivre" },
-
-    { "id": "ml-021", "nome": "Chocadeira Automática 72 Ovos Bivolt Ovoscópio Inmetro BT-420", "categoria": "agro-rural", "preco": 575.93, "preco_data": "10/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_928705-MLA111283103903_052026-E.webp", "link_afiliado": "https://meli.la/2XDjNUV", "fonte": "mercadolivre" },
-    { "id": "ml-022", "nome": "Triturador de Galhos Elétrico Garthen TOG-2300 para Compostagem", "categoria": "agro-rural", "preco": 1536.90, "preco_data": "10/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_640885-MLA108022501107_032026-E.webp", "link_afiliado": "https://meli.la/2SCwxqk", "fonte": "mercadolivre" },
-    { "id": "ml-023", "nome": "Câmara de Cultivo Transparente Selada para Cogumelos", "categoria": "agro-rural", "preco": 236.77, "preco_data": "10/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_727768-CBT119374156907_102026-E.webp", "link_afiliado": "https://meli.la/2WPXok3", "fonte": "mercadolivre" },
-    { "id": "ml-024", "nome": "Cortador de Grama Recarregável Portátil Doméstico", "categoria": "agro-rural", "preco": 206.03, "preco_data": "10/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_875831-MLB115239606662_082026-E.webp", "link_afiliado": "https://meli.la/1n7YPqY", "fonte": "mercadolivre" },
-
-    { "id": "ml-025", "nome": "Máquina Assentamento de Argamassa em Tijolos Parede Argafast", "categoria": "construcao-reforma", "preco": 274.13, "preco_data": "10/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_667816-MLB93604323366_102025-E.webp", "link_afiliado": "https://meli.la/2MGBSsm", "fonte": "mercadolivre" },
-    { "id": "ml-026", "nome": "Máquina de Pintura Sistema Airless 1100W 127V + Misturador", "categoria": "construcao-reforma", "preco": 2369.90, "preco_data": "10/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_939432-MLB119917619355_102026-E.webp", "link_afiliado": "https://meli.la/1Ztxe3d", "fonte": "mercadolivre" },
-    { "id": "ml-027", "nome": "Máquina Fazer Blocos de Concreto Vibraforma Semiautomática", "categoria": "construcao-reforma", "preco": 19500.00, "preco_data": "10/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_799210-MLA119185070270_112026-E.webp", "link_afiliado": "https://meli.la/15K4pyS", "fonte": "mercadolivre" },
-    { "id": "ml-028", "nome": "Betoneira 400 Litros com Motor IZI Max CSM", "categoria": "construcao-reforma", "preco": 4789.00, "preco_data": "10/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_623627-MLA113005157956_072026-E.webp", "link_afiliado": "https://meli.la/32VcSGM", "fonte": "mercadolivre" },
-
-    { "id": "ml-029", "nome": "Twotrees TTC450 Ultra CNC Router 500W para Madeira", "categoria": "serralheria-marcenaria", "preco": 5299.00, "preco_data": "10/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_720526-MLB119072418479_102026-E.webp", "link_afiliado": "https://meli.la/1QtZT1J", "fonte": "mercadolivre" },
-    { "id": "ml-030", "nome": "Serra Esquadria Makita 260mm 1450W LS1110F", "categoria": "serralheria-marcenaria", "preco": 2037.44, "preco_data": "10/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_953425-MLA99533826148_122025-E.webp", "link_afiliado": "https://meli.la/2sDg4nj", "fonte": "mercadolivre" },
-    { "id": "ml-031", "nome": "Máquina de Solda a Laser Portátil 200W 3 em 1 Soldar/Cortar/Limpar", "categoria": "serralheria-marcenaria", "preco": 244.02, "preco_data": "10/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_814294-CBT105801248369_012026-E.webp", "link_afiliado": "https://meli.la/2oFtN8h", "fonte": "mercadolivre" },
-    { "id": "ml-032", "nome": "Furadeira de Bancada Elétrica 13mm 350W Tssaper", "categoria": "serralheria-marcenaria", "preco": 636.58, "preco_data": "10/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_995483-MLA97348795353_112025-E.webp", "link_afiliado": "https://meli.la/1jzLVT3", "fonte": "mercadolivre" },
-
-    { "id": "ml-033", "nome": "Tufting Gun Máquina Tapete DIY Para Fazer Tapete 110-240V", "categoria": "costura-textil", "preco": 788.48, "preco_data": "10/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_610297-MLB112294429317_052026-E.webp", "link_afiliado": "https://meli.la/1r62y77", "fonte": "mercadolivre" },
-    { "id": "ml-034", "nome": "Máquina de Costura Reta Direct-Drive Industrial Jack F6", "categoria": "costura-textil", "preco": 2418.38, "preco_data": "10/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_999497-MLB108957662871_032026-E.webp", "link_afiliado": "https://meli.la/2gYuh8s", "fonte": "mercadolivre" },
-    { "id": "ml-035", "nome": "Máquina de Overlock Doméstica Singer S0105", "categoria": "costura-textil", "preco": 1896.78, "preco_data": "10/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_693653-MLA99468513630_112025-E.webp", "link_afiliado": "https://meli.la/2oLxnKP", "fonte": "mercadolivre" },
-    { "id": "ml-036", "nome": "Máquina de Costura Galoneira Jack Direct Drive JK-W4-D Completa", "categoria": "costura-textil", "preco": 5600.00, "preco_data": "10/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_970524-MLA99483793594_112025-E.webp", "link_afiliado": "https://meli.la/2n4hGte", "fonte": "mercadolivre" },
-
-    { "id": "ml-037", "nome": "Destilador de Óleos Essenciais Inox 304 100 Litros", "categoria": "beleza-estetica", "preco": 7900.00, "preco_data": "10/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_938132-MLB107828759018_032026-E.webp", "link_afiliado": "https://meli.la/21LkEpB", "fonte": "mercadolivre" },
-    { "id": "ml-038", "nome": "Aquecedor de Toalhas Elétrico Inteligente com Controle", "categoria": "beleza-estetica", "preco": 692.89, "preco_data": "10/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_602431-CBT112622385201_062026-E.webp", "link_afiliado": "https://meli.la/1jnRDDH", "fonte": "mercadolivre" },
-    { "id": "ml-039", "nome": "Máquina de Fazer Sabonete", "categoria": "beleza-estetica", "preco": 2000.00, "preco_data": "10/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_994175-MLB121087811765_112026-E.webp", "link_afiliado": "https://meli.la/2AjqsLX", "fonte": "mercadolivre" },
-    { "id": "ml-040", "nome": "Máquina Envasadora e Dosadora de Perfumes", "categoria": "beleza-estetica", "preco": 1452.75, "preco_data": "10/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_660011-MLB82099240657_012025-E.webp", "link_afiliado": "https://meli.la/19yArQ2", "fonte": "mercadolivre" },
-
-    { "id": "ml-041", "nome": "Lavadora de Alta Pressão WAP Ousada Plus 2200 1500W 1750 PSI", "categoria": "limpeza-servicos", "preco": 465.40, "preco_data": "10/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_694471-MLA96077668763_102025-E.webp", "link_afiliado": "https://meli.la/2ZmzJYo", "fonte": "mercadolivre" },
-    { "id": "ml-042", "nome": "Re.sole Máquina de Lavar Tênis Profissional 220V", "categoria": "limpeza-servicos", "preco": 15500.00, "preco_data": "10/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_730519-MLB118739707584_102026-E.webp", "link_afiliado": "https://meli.la/1evoU81", "fonte": "mercadolivre" },
-    { "id": "ml-043", "nome": "Aspirador de Pó e Água WAP GTW Inox 12 1400W 127V", "categoria": "limpeza-servicos", "preco": 299.00, "preco_data": "10/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_933991-MLA99990557667_112025-E.webp", "link_afiliado": "https://meli.la/1F3g4W5", "fonte": "mercadolivre" },
-    { "id": "ml-044", "nome": "Extratora Limpadora de Estofados Kelns para Sofá, Colchão e Tapete", "categoria": "limpeza-servicos", "preco": 359.99, "preco_data": "10/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_986083-MLB118616792832_102026-E.webp", "link_afiliado": "https://meli.la/1eahLDg", "fonte": "mercadolivre" },
-
-    { "id": "shp-001", "nome": "Mini Processador Elétrico 4 Lâminas 3L Moedor de Carne Tritura Verduras e Temperos", "categoria": "alimentacao-bebidas", "preco": 148.65, "preco_data": "12/11/2026", "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-7rfh4-m9ah4acu9mzt0f", "link_afiliado": "https://s.shopee.com.br/gRkiuxwGG", "fonte": "shopee" },
-    { "id": "shp-002", "nome": "Descascador Elétrico Automático Portátil 127/220V — Alho, Uvas, Frutas e Legumes", "categoria": "alimentacao-bebidas", "preco": 52.99, "preco_data": "12/11/2026", "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-821f9-mh84rmlerk0c54", "link_afiliado": "https://s.shopee.com.br/qlAvDxIvJ", "fonte": "shopee" },
-    { "id": "ml-045", "nome": "Máquina de Solda, Corte a Laser e Limpeza 4 em 1 — 1.500W 220V", "categoria": "oficina-automotivo", "preco": 44900.00, "preco_data": "12/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_971106-MLB114601218326_082026-E.webp", "link_afiliado": "https://meli.la/1KcXNDt", "fonte": "mercadolivre" },
-    { "id": "ml-046", "nome": "Máquina de Impressão Plana UV de Mesa Eufymake E1 (capinhas de celular, canecas, etc.)", "categoria": "impressao-personalizacao", "preco": 13474.97, "preco_data": "12/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_680094-CBT118971274885_102026-E.webp", "link_afiliado": "https://meli.la/2FDcPMY", "fonte": "mercadolivre" },
-    { "id": "ml-047", "nome": "Carregador Portátil para Carro Elétrico (Wallbox) MDFF 32A 7kW Cabo 5m", "categoria": "oficina-automotivo", "preco": 939.93, "preco_data": "12/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_633561-MLA110969492755_042026-E.webp", "link_afiliado": "https://meli.la/29g3WHf", "fonte": "mercadolivre" },
-    { "id": "ml-048", "nome": "Máquina de Fabricar Pregos (indústria)", "categoria": "construcao-reforma", "preco": 115000.00, "preco_data": "12/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_785563-MLB115400093134_082026-E.webp", "link_afiliado": "https://meli.la/2nnvELB", "fonte": "mercadolivre" },
-    { "id": "ml-049", "nome": "Usina de Reciclagem de Pneus (industrial completa)", "categoria": "reciclagem", "preco": 3450800.00, "preco_data": "12/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_609792-MLB46278636940_062021-E.webp", "link_afiliado": "https://meli.la/2SPP7Hz", "fonte": "mercadolivre" },
-    { "id": "ml-050", "nome": "Prensa Hidráulica Máquina Extratora de Óleo Automática (coco, chia, gergelim)", "categoria": "alimentacao-bebidas", "preco": 2646.00, "preco_data": "12/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_626342-MLA96425726974_102025-E.webp", "link_afiliado": "https://meli.la/1hyDDGZ", "fonte": "mercadolivre" },
-
-    { "id": "ml-051", "nome": "Máquina Datadora Hot Stamp Manual Cabeça de Cobre (acabamento dourado)", "categoria": "impressao-personalizacao", "preco": 345.99, "preco_data": "17/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_793479-MLA111111992987_052026-E.webp", "link_afiliado": "https://meli.la/1jsmTuU", "fonte": "mercadolivre" },
-    { "id": "ml-052", "nome": "Extrusora de Filamento 3D de Mesa para PET Reciclado 127/220V", "categoria": "impressao-personalizacao", "preco": 907.45, "preco_data": "17/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_722003-CBT114519597342_082026-E.webp", "link_afiliado": "https://meli.la/2PAMSC4", "fonte": "mercadolivre" },
-    { "id": "ml-053", "nome": "Envasadora de Sachês Profills Linha TP 85 a 300 (água, suco)", "categoria": "alimentacao-bebidas", "preco": 64900.00, "preco_data": "17/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_749287-MLB114185181914_082026-E.webp", "link_afiliado": "https://meli.la/1xFAtsV", "fonte": "mercadolivre" },
-    { "id": "ml-054", "nome": "Envasadora Automática de Pouch para Sucos e Concentrados", "categoria": "alimentacao-bebidas", "preco": 310900.00, "preco_data": "17/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_739012-MLB115662367251_082026-E.webp", "link_afiliado": "https://meli.la/2uyc7go", "fonte": "mercadolivre" },
-    { "id": "ml-055", "nome": "Prensa de Tijolo Ecológico Solo-Cimento Semi-Automática (3.500/dia)", "categoria": "construcao-reforma", "preco": 35000.00, "preco_data": "17/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_652889-MLB113732925432_072026-E.webp", "link_afiliado": "https://meli.la/2v2VnNw", "fonte": "mercadolivre" },
-    { "id": "ml-056", "nome": "Seladora Industrial a Vácuo de Câmara 1 Barra 26cm RG-DZ260C", "categoria": "alimentacao-bebidas", "preco": 3989.99, "preco_data": "17/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_988109-MLA99489574772_112025-E.webp", "link_afiliado": "https://meli.la/1rXNhws", "fonte": "mercadolivre" },
-    { "id": "ml-057", "nome": "Desidratador de Alimentos 8 Bandejas Aço Inox 400W", "categoria": "alimentacao-bebidas", "preco": 846.00, "preco_data": "17/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_934876-MLA114968572554_082026-E.webp", "link_afiliado": "https://meli.la/1H16HYc", "fonte": "mercadolivre" },
-    { "id": "ml-058", "nome": "Máquina de Salgados Empanadeira Inox 60g Compacta Print (nuggets, kibe)", "categoria": "alimentacao-bebidas", "preco": 3267.99, "preco_data": "17/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_775851-MLB118253849083_092026-E.webp", "link_afiliado": "https://meli.la/2BEkkK6", "fonte": "mercadolivre" },
-    { "id": "ml-059", "nome": "Moedor de Carne Elétrico 2000W 220V com Embutidor de Linguiça", "categoria": "alimentacao-bebidas", "preco": 1037.99, "preco_data": "17/11/2026", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_747417-MLB117657424588_102026-E.webp", "link_afiliado": "https://meli.la/2eUjPyZ", "fonte": "mercadolivre" },
-
-    { "id": "shp-003", "nome": "Chave de Impacto Parafusadeira Reforçada 1/2\" 21V Bivolt (afrouxa roda de carro)", "categoria": "ferramentas-eletricas", "preco": 190.00, "preco_data": "18/11/2026", "imagem": "https://down-br.img.susercontent.com/file/br-11134207-81z1k-mgc0vsihk2rp03", "link_afiliado": "https://s.shopee.com.br/2LZyjoTxHm", "fonte": "shopee" },
-    { "id": "shp-004", "nome": "Maçarico Portátil 1300°C Recarregável com Chama Ajustável (Cozinha e Solda)", "categoria": "ferramentas-eletricas", "preco": 22.22, "preco_data": "18/11/2026", "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820lq-mslgr8rug9vqbb", "link_afiliado": "https://s.shopee.com.br/2VtOw7TJwp", "fonte": "shopee" },
-    { "id": "shp-005", "nome": "Endoscópio Industrial HD com Tela — Câmera de Inspeção Cabo Flexível à Prova d'Água", "categoria": "ferramentas-eletricas", "preco": 183.40, "preco_data": "18/11/2026", "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820mh-mve3vl01k4ci7b", "link_afiliado": "https://s.shopee.com.br/1LhRXyXlJc", "fonte": "shopee" },
-    { "id": "shp-006", "nome": "Compressor de Ar Portátil 5 em 1 — 150PSI + Jump Starter + Lanterna LED + SOS", "categoria": "ferramentas-eletricas", "preco": 257.26, "preco_data": "18/11/2026", "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820l5-modo0wpjz6rqff", "link_afiliado": "https://s.shopee.com.br/1W0rkHX7yf", "fonte": "shopee" },
-    { "id": "shp-007", "nome": "Gabarito Afiador de Brocas Universal para Esmerilhadeira 125mm", "categoria": "ferramentas-eletricas", "preco": 24.50, "preco_data": "18/11/2026", "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820lb-mqj9i6kawd1e3f", "link_afiliado": "https://s.shopee.com.br/1gKHwaWUdi", "fonte": "shopee" },
-    { "id": "shp-008", "nome": "Serra Sabre KINETX 68VF Brushless Sem Fio + 4 Lâminas + 2 Baterias (galho, cano, metal)", "categoria": "ferramentas-eletricas", "preco": 173.85, "preco_data": "18/11/2026", "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820lu-morxmy12aiv91b", "link_afiliado": "https://s.shopee.com.br/30pfX4V4tk", "fonte": "shopee" },
-    { "id": "shp-009", "nome": "Pistola de Pintura Sem Fio 2 Baterias — Pulverizador 1000ml (Parede, Madeira, Metal)", "categoria": "ferramentas-eletricas", "preco": 179.55, "preco_data": "18/11/2026", "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820lv-mvffhp7cii2q6a", "link_afiliado": "https://s.shopee.com.br/3B95jNURYn", "fonte": "shopee" },
-    { "id": "shp-010", "nome": "Pinador/Grampeador Pneumático MTX para Pinos de 10-50mm (marcenaria, reparos)", "categoria": "ferramentas-eletricas", "preco": 206.43, "preco_data": "18/11/2026", "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-820n4-mnoq0cv24g03fc", "link_afiliado": "https://s.shopee.com.br/2gCp8SWLZi", "fonte": "shopee" }
+    {
+      "id": "ml-001",
+      "nome": "Parafusadeira e Furadeira WF12K3.2 Bateria 12V WAP",
+      "categoria": "ferramentas-eletricas",
+      "preco": 196.43,
+      "preco_data": "10/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_804305-MLA119589286173_102026-E.webp",
+      "link_afiliado": "https://meli.la/2RNv55v",
+      "fonte": "mercadolivre",
+      "nota": "Monta móvel, instala prateleira e resolve reparo do dia a dia. 12V dá conta de madeira e drywall; para furar concreto você vai querer uma de impacto."
+    },
+    {
+      "id": "ml-002",
+      "nome": "Esmerilhadeira Angular 115mm BLACK+DECKER 11000Rpm G720 820W",
+      "categoria": "ferramentas-eletricas",
+      "preco": 284.9,
+      "preco_data": "10/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_636198-MLA99454385366_112025-E.webp",
+      "link_afiliado": "https://meli.la/2bnxjfB",
+      "fonte": "mercadolivre",
+      "nota": "Corta e desbasta metal, cerâmica e concreto conforme o disco que você põe. Confira a voltagem antes de fechar — este modelo é 220V."
+    },
+    {
+      "id": "ml-003",
+      "nome": "Lixadeira Profissional Orbital Bosch Professional GSS 140 Azul",
+      "categoria": "ferramentas-eletricas",
+      "preco": 255.99,
+      "preco_data": "10/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_910271-MLA116702565379_082026-E.webp",
+      "link_afiliado": "https://meli.la/2vypLVi",
+      "fonte": "mercadolivre",
+      "nota": "Orbital é para acabamento fino em madeira e massa corrida. Para desbaste pesado ela não serve: aí o caso é roto-orbital ou lixadeira de cinta."
+    },
+    {
+      "id": "ml-004",
+      "nome": "Serra Circular 7.1/4\" Para Madeira 1100W 220V Profissional",
+      "categoria": "ferramentas-eletricas",
+      "preco": 265.9,
+      "preco_data": "10/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_892711-MLB116047190340_092026-E.webp",
+      "link_afiliado": "https://meli.la/2Dt4DR6",
+      "fonte": "mercadolivre",
+      "nota": "Corta madeira, MDF e compensado em linha reta. Sem guia ou bancada o corte sai torto, então considere esse custo junto."
+    },
+    {
+      "id": "ml-005",
+      "nome": "Máquina Fabricadora de Gelo Turbo Ice Mg1500 13kg Portátil",
+      "categoria": "alimentacao-bebidas",
+      "preco": 519.9,
+      "preco_data": "10/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_923094-MLA109787276087_032026-E.webp",
+      "link_afiliado": "https://meli.la/2Ani5dG",
+      "fonte": "mercadolivre",
+      "nota": "Produz gelo em cubo para bar, lanchonete e evento. Portátil, liga em tomada comum — confira a produção diária antes de dimensionar."
+    },
+    {
+      "id": "ml-006",
+      "nome": "Máquina Vending de Bolinha Dupla + Pedestal + Bolinhas",
+      "categoria": "alimentacao-bebidas",
+      "preco": 2300,
+      "preco_data": "10/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_657490-MLB92773543849_092025-E.webp",
+      "link_afiliado": "https://meli.la/1rqsD5t",
+      "fonte": "mercadolivre",
+      "nota": "Vending de bolinha funciona por localização: escola, padaria, salão. O retorno depende inteiramente do ponto onde você instala."
+    },
+    {
+      "id": "ml-007",
+      "nome": "Máquina de Algodão Doce Profissional Inovamaq AD-43",
+      "categoria": "alimentacao-bebidas",
+      "preco": 1131.45,
+      "preco_data": "10/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_801372-MLB89166604386_082025-E.webp",
+      "link_afiliado": "https://meli.la/1sAmDfQ",
+      "fonte": "mercadolivre",
+      "nota": "Algodão doce é clássico de festa, praça e evento. Máquina profissional aguenta uso contínuo, diferente das de brinquedo."
+    },
+    {
+      "id": "ml-008",
+      "nome": "Encapsulador de Cápsulas Manual Semiautomático 100 Furos",
+      "categoria": "alimentacao-bebidas",
+      "preco": 125.13,
+      "preco_data": "10/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_912020-MLB100036262191_122025-E.webp",
+      "link_afiliado": "https://meli.la/1cuArDX",
+      "fonte": "mercadolivre",
+      "nota": "Encapsulador manual para quem produz suplemento ou tempero em cápsula. Semiautomático: ainda exige trabalho braçal a cada ciclo."
+    },
+    {
+      "id": "ml-009",
+      "nome": "Impressora 3D Creality K2 Combo com CFS Multicolor 600 mm/s",
+      "categoria": "impressao-personalizacao",
+      "preco": 5699.05,
+      "preco_data": "10/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_808946-MLA115893142988_092026-E.webp",
+      "link_afiliado": "https://meli.la/1ynAqeW",
+      "fonte": "mercadolivre",
+      "nota": "Impressora 3D multicolor com alimentador automático. Mercado de peça sob medida e reposição é real, mas exige aprender modelagem."
+    },
+    {
+      "id": "ml-010",
+      "nome": "Prensa Sublimadora de Caneca Importway Cilíndrica 220V",
+      "categoria": "impressao-personalizacao",
+      "preco": 364.9,
+      "preco_data": "10/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_767424-MLA99434328268_112025-E.webp",
+      "link_afiliado": "https://meli.la/2hAnHEV",
+      "fonte": "mercadolivre",
+      "nota": "Prensa de caneca é a porta de entrada mais barata da personalização. Caneca sublimática e tinta correta são obrigatórias."
+    },
+    {
+      "id": "ml-011",
+      "nome": "Prensa Térmica Plana Sublimação Maqmei 40x60 V2",
+      "categoria": "impressao-personalizacao",
+      "preco": 2140.54,
+      "preco_data": "10/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_692916-MLA99982193327_112025-E.webp",
+      "link_afiliado": "https://meli.la/2xgsTL4",
+      "fonte": "mercadolivre",
+      "nota": "Prensa plana 40x60 atende camiseta, almofada e azulejo. Tamanho grande abre mais tipos de produto que as A4."
+    },
+    {
+      "id": "ml-012",
+      "nome": "Ankisub Máquina Gravadora e Cortadora a Laser 5,5W CNC 40x40cm",
+      "categoria": "impressao-personalizacao",
+      "preco": 1130,
+      "preco_data": "10/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_853274-MLA119399315519_102026-E.webp",
+      "link_afiliado": "https://meli.la/1kek2EH",
+      "fonte": "mercadolivre",
+      "nota": "Laser de 5,5W grava e corta MDF fino, couro e acrílico. Não corta metal — para isso é laser de fibra, outra faixa de preço."
+    },
+    {
+      "id": "ml-013",
+      "nome": "Peletizadora W1000 Até 1000kg com Motor 380V",
+      "categoria": "reciclagem",
+      "preco": 49919.99,
+      "preco_data": "10/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_831071-MLB114679607612_082026-E.webp",
+      "link_afiliado": "https://meli.la/2yF6a37",
+      "fonte": "mercadolivre"
+    },
+    {
+      "id": "ml-014",
+      "nome": "Briquetadeira de Carvão 250 kg/h",
+      "categoria": "reciclagem",
+      "preco": 12000,
+      "preco_data": "10/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_920770-MLB120717511057_112026-E.webp",
+      "link_afiliado": "https://meli.la/13Q15V3",
+      "fonte": "mercadolivre",
+      "nota": "Briquetadeira transforma resíduo em briquete de carvão. Produção de 250 kg/h exige matéria-prima constante — garanta a fonte antes."
+    },
+    {
+      "id": "ml-015",
+      "nome": "Trituradora Profissional de Plásticos — Precious Plastic",
+      "categoria": "reciclagem",
+      "preco": 32720,
+      "preco_data": "10/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_656665-MLB118852328753_102026-E.webp",
+      "link_afiliado": "https://meli.la/2JShXfe",
+      "fonte": "mercadolivre"
+    },
+    {
+      "id": "ml-016",
+      "nome": "Prensa Hidráulica Industrial 23 Ton Brave Bull",
+      "categoria": "reciclagem",
+      "preco": 1163.03,
+      "preco_data": "10/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_728565-MLB112555486037_062026-E.webp",
+      "link_afiliado": "https://meli.la/1cwmxia",
+      "fonte": "mercadolivre",
+      "nota": "Prensa hidráulica de 23 toneladas para oficina e montagem. Troca de rolamento e bucha fica muito mais simples."
+    },
+    {
+      "id": "ml-017",
+      "nome": "Politriz Angular Automotiva 7\" 1200W Profissional BPA1200",
+      "categoria": "oficina-automotivo",
+      "preco": 264.9,
+      "preco_data": "10/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_640239-MLA116828282460_092026-E.webp",
+      "link_afiliado": "https://meli.la/1tMqmA6",
+      "fonte": "mercadolivre",
+      "nota": "Politriz de 7\" para polimento e cristalização de pintura. Serviço de estética automotiva tem margem boa e demanda constante."
+    },
+    {
+      "id": "ml-018",
+      "nome": "Máquina de Solda Inversora MMA Masteryang 200ITD 200A Sem Gás",
+      "categoria": "oficina-automotivo",
+      "preco": 515.96,
+      "preco_data": "10/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_868733-MLA96898399190_112025-E.webp",
+      "link_afiliado": "https://meli.la/1B3BFCB",
+      "fonte": "mercadolivre",
+      "nota": "Inversora MMA de 200A solda eletrodo em estrutura, portão e grade. Sem gás, mais simples de operar que MIG."
+    },
+    {
+      "id": "ml-019",
+      "nome": "Vulcanizadora Para Pneu com Câmara V-300/C Emeb",
+      "categoria": "oficina-automotivo",
+      "preco": 784.4,
+      "preco_data": "10/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_941171-MLA104250778300_012026-E.webp",
+      "link_afiliado": "https://meli.la/1DicR9G",
+      "fonte": "mercadolivre",
+      "nota": "Vulcanizadora conserta pneu com câmara. Equipamento de borracharia, mercado estabelecido no interior e em estrada."
+    },
+    {
+      "id": "ml-020",
+      "nome": "Solda Ponto Bateria Lítio 18650 Pulso Duplo 10.000W com Pedal",
+      "categoria": "oficina-automotivo",
+      "preco": 589,
+      "preco_data": "10/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_781484-MLB116272671549_082026-E.webp",
+      "link_afiliado": "https://meli.la/18XrZfP",
+      "fonte": "mercadolivre",
+      "nota": "Solda ponto para montar pack de bateria 18650. Nicho técnico: patinete, bike elétrica, ferramenta sem fio."
+    },
+    {
+      "id": "ml-021",
+      "nome": "Chocadeira Automática 72 Ovos Bivolt Ovoscópio Inmetro BT-420",
+      "categoria": "agro-rural",
+      "preco": 575.93,
+      "preco_data": "10/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_928705-MLA111283103903_052026-E.webp",
+      "link_afiliado": "https://meli.la/2XDjNUV",
+      "fonte": "mercadolivre",
+      "nota": "Chocadeira de 72 ovos com controle automático e ovoscópio. Certificada pelo Inmetro, o que nem toda concorrente é."
+    },
+    {
+      "id": "ml-022",
+      "nome": "Triturador de Galhos Elétrico Garthen TOG-2300 para Compostagem",
+      "categoria": "agro-rural",
+      "preco": 1536.9,
+      "preco_data": "10/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_640885-MLA108022501107_032026-E.webp",
+      "link_afiliado": "https://meli.la/2SCwxqk",
+      "fonte": "mercadolivre",
+      "nota": "Tritura galho e vira composto ou cobertura. Serve para quem tem área verde ou presta serviço de poda."
+    },
+    {
+      "id": "ml-023",
+      "nome": "Câmara de Cultivo Transparente Selada para Cogumelos",
+      "categoria": "agro-rural",
+      "preco": 236.77,
+      "preco_data": "10/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_727768-CBT119374156907_102026-E.webp",
+      "link_afiliado": "https://meli.la/2WPXok3",
+      "fonte": "mercadolivre",
+      "nota": "Câmara selada para cultivo de cogumelo. Controle de umidade é o ponto crítico do cultivo — é o que ela resolve."
+    },
+    {
+      "id": "ml-024",
+      "nome": "Cortador de Grama Recarregável Portátil Doméstico",
+      "categoria": "agro-rural",
+      "preco": 206.03,
+      "preco_data": "10/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_875831-MLB115239606662_082026-E.webp",
+      "link_afiliado": "https://meli.la/1n7YPqY",
+      "fonte": "mercadolivre",
+      "nota": "Cortador recarregável para grama de quintal. Portátil e leve; área grande pede máquina com motor."
+    },
+    {
+      "id": "ml-025",
+      "nome": "Máquina Assentamento de Argamassa em Tijolos Parede Argafast",
+      "categoria": "construcao-reforma",
+      "preco": 274.13,
+      "preco_data": "10/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_667816-MLB93604323366_102025-E.webp",
+      "link_afiliado": "https://meli.la/2MGBSsm",
+      "fonte": "mercadolivre",
+      "nota": "Aplica argamassa em tijolo de forma uniforme. Ganho está na velocidade de assentamento, não na economia de material."
+    },
+    {
+      "id": "ml-026",
+      "nome": "Máquina de Pintura Sistema Airless 1100W 127V + Misturador",
+      "categoria": "construcao-reforma",
+      "preco": 2369.9,
+      "preco_data": "10/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_939432-MLB119917619355_102026-E.webp",
+      "link_afiliado": "https://meli.la/1Ztxe3d",
+      "fonte": "mercadolivre",
+      "nota": "Airless pinta parede e fachada muito mais rápido que rolo. Compensa em obra grande; em parede pequena o setup toma mais tempo que pintar."
+    },
+    {
+      "id": "ml-027",
+      "nome": "Máquina Fazer Blocos de Concreto Vibraforma Semiautomática",
+      "categoria": "construcao-reforma",
+      "preco": 19500,
+      "preco_data": "10/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_799210-MLA119185070270_112026-E.webp",
+      "link_afiliado": "https://meli.la/15K4pyS",
+      "fonte": "mercadolivre"
+    },
+    {
+      "id": "ml-028",
+      "nome": "Betoneira 400 Litros com Motor IZI Max CSM",
+      "categoria": "construcao-reforma",
+      "preco": 4789,
+      "preco_data": "10/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_623627-MLA113005157956_072026-E.webp",
+      "link_afiliado": "https://meli.la/32VcSGM",
+      "fonte": "mercadolivre",
+      "nota": "Betoneira de 400 litros atende obra pequena e média. Volume alto para quem presta serviço, exagerado para uso próprio esporádico."
+    },
+    {
+      "id": "ml-029",
+      "nome": "Twotrees TTC450 Ultra CNC Router 500W para Madeira",
+      "categoria": "serralheria-marcenaria",
+      "preco": 5299,
+      "preco_data": "10/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_720526-MLB119072418479_102026-E.webp",
+      "link_afiliado": "https://meli.la/1QtZT1J",
+      "fonte": "mercadolivre",
+      "nota": "CNC router corta e grava madeira e MDF com precisão de máquina. Curva de aprendizado em software é real, reserve tempo pra isso."
+    },
+    {
+      "id": "ml-030",
+      "nome": "Serra Esquadria Makita 260mm 1450W LS1110F",
+      "categoria": "serralheria-marcenaria",
+      "preco": 2037.44,
+      "preco_data": "10/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_953425-MLA99533826148_122025-E.webp",
+      "link_afiliado": "https://meli.la/2sDg4nj",
+      "fonte": "mercadolivre",
+      "nota": "Serra de esquadria é o que dá corte em ângulo exato — rodapé, moldura, forro. Marca consolidada, peça de reposição fácil de achar."
+    },
+    {
+      "id": "ml-031",
+      "nome": "Máquina de Solda a Laser Portátil 200W 3 em 1 Soldar/Cortar/Limpar",
+      "categoria": "serralheria-marcenaria",
+      "preco": 244.02,
+      "preco_data": "10/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_814294-CBT105801248369_012026-E.webp",
+      "link_afiliado": "https://meli.la/2oFtN8h",
+      "fonte": "mercadolivre",
+      "nota": "Solda laser portátil solda, corta e limpa. Versátil, mas exige EPI adequado — laser de 200W não é brinquedo."
+    },
+    {
+      "id": "ml-032",
+      "nome": "Furadeira de Bancada Elétrica 13mm 350W Tssaper",
+      "categoria": "serralheria-marcenaria",
+      "preco": 636.58,
+      "preco_data": "10/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_995483-MLA97348795353_112025-E.webp",
+      "link_afiliado": "https://meli.la/1jzLVT3",
+      "fonte": "mercadolivre",
+      "nota": "Resolve o furo preciso e repetido que furadeira de mão não garante. 350W atende madeira e metal fino; aço grosso pede mais potência."
+    },
+    {
+      "id": "ml-033",
+      "nome": "Tufting Gun Máquina Tapete DIY Para Fazer Tapete 110-240V",
+      "categoria": "costura-textil",
+      "preco": 788.48,
+      "preco_data": "10/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_610297-MLB112294429317_052026-E.webp",
+      "link_afiliado": "https://meli.la/1r62y77",
+      "fonte": "mercadolivre",
+      "nota": "Pistola de tufting faz tapete personalizado. Mercado de decoração sob encomenda cresceu com redes sociais."
+    },
+    {
+      "id": "ml-034",
+      "nome": "Máquina de Costura Reta Direct-Drive Industrial Jack F6",
+      "categoria": "costura-textil",
+      "preco": 2418.38,
+      "preco_data": "10/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_999497-MLB108957662871_032026-E.webp",
+      "link_afiliado": "https://meli.la/2gYuh8s",
+      "fonte": "mercadolivre",
+      "nota": "Reta industrial direct-drive é máquina de produção, não doméstica. Costura o dia inteiro sem esquentar."
+    },
+    {
+      "id": "ml-035",
+      "nome": "Máquina de Overlock Doméstica Singer S0105",
+      "categoria": "costura-textil",
+      "preco": 1896.78,
+      "preco_data": "10/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_693653-MLA99468513630_112025-E.webp",
+      "link_afiliado": "https://meli.la/2oLxnKP",
+      "fonte": "mercadolivre",
+      "nota": "Overlock faz o acabamento que reta não faz. Quem vende roupa precisa das duas, não de uma só."
+    },
+    {
+      "id": "ml-036",
+      "nome": "Máquina de Costura Galoneira Jack Direct Drive JK-W4-D Completa",
+      "categoria": "costura-textil",
+      "preco": 5600,
+      "preco_data": "10/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_970524-MLA99483793594_112025-E.webp",
+      "link_afiliado": "https://meli.la/2n4hGte",
+      "fonte": "mercadolivre",
+      "nota": "Galoneira fecha barra e faz acabamento de malha. Completa o trio de quem monta confecção pequena."
+    },
+    {
+      "id": "ml-037",
+      "nome": "Destilador de Óleos Essenciais Inox 304 100 Litros",
+      "categoria": "beleza-estetica",
+      "preco": 7900,
+      "preco_data": "10/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_938132-MLB107828759018_032026-E.webp",
+      "link_afiliado": "https://meli.la/21LkEpB",
+      "fonte": "mercadolivre",
+      "nota": "Destilador de 100 litros em inox 304 para óleo essencial. Volume de produção, não de experimento caseiro."
+    },
+    {
+      "id": "ml-038",
+      "nome": "Aquecedor de Toalhas Elétrico Inteligente com Controle",
+      "categoria": "beleza-estetica",
+      "preco": 692.89,
+      "preco_data": "10/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_602431-CBT112622385201_062026-E.webp",
+      "link_afiliado": "https://meli.la/1jnRDDH",
+      "fonte": "mercadolivre",
+      "nota": "Aquecedor de toalha para salão, barbearia e estética. Item de percepção de qualidade no atendimento."
+    },
+    {
+      "id": "ml-039",
+      "nome": "Máquina de Fazer Sabonete",
+      "categoria": "beleza-estetica",
+      "preco": 2000,
+      "preco_data": "10/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_994175-MLB121087811765_112026-E.webp",
+      "link_afiliado": "https://meli.la/2AjqsLX",
+      "fonte": "mercadolivre",
+      "nota": "Produção de sabonete artesanal, mercado com margem boa em feira e loja de presente."
+    },
+    {
+      "id": "ml-040",
+      "nome": "Máquina Envasadora e Dosadora de Perfumes",
+      "categoria": "beleza-estetica",
+      "preco": 1452.75,
+      "preco_data": "10/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_660011-MLB82099240657_012025-E.webp",
+      "link_afiliado": "https://meli.la/19yArQ2",
+      "fonte": "mercadolivre",
+      "nota": "Envasadora dosa perfume com precisão. Quem fraciona essência precisa disso para padronizar o volume."
+    },
+    {
+      "id": "ml-041",
+      "nome": "Lavadora de Alta Pressão WAP Ousada Plus 2200 1500W 1750 PSI",
+      "categoria": "limpeza-servicos",
+      "preco": 465.4,
+      "preco_data": "10/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_694471-MLA96077668763_102025-E.webp",
+      "link_afiliado": "https://meli.la/2ZmzJYo",
+      "fonte": "mercadolivre",
+      "nota": "Lavadora de 1750 PSI atende quintal, calçada e carro. Para serviço profissional diário, considere modelo de maior vazão."
+    },
+    {
+      "id": "ml-042",
+      "nome": "Re.sole Máquina de Lavar Tênis Profissional 220V",
+      "categoria": "limpeza-servicos",
+      "preco": 15500,
+      "preco_data": "10/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_730519-MLB118739707584_102026-E.webp",
+      "link_afiliado": "https://meli.la/1evoU81",
+      "fonte": "mercadolivre"
+    },
+    {
+      "id": "ml-043",
+      "nome": "Aspirador de Pó e Água WAP GTW Inox 12 1400W 127V",
+      "categoria": "limpeza-servicos",
+      "preco": 299,
+      "preco_data": "10/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_933991-MLA99990557667_112025-E.webp",
+      "link_afiliado": "https://meli.la/1F3g4W5",
+      "fonte": "mercadolivre",
+      "nota": "Aspirador de pó e água em inox aguenta uso pesado. Base de quem presta serviço de limpeza pós-obra."
+    },
+    {
+      "id": "ml-044",
+      "nome": "Extratora Limpadora de Estofados Kelns para Sofá, Colchão e Tapete",
+      "categoria": "limpeza-servicos",
+      "preco": 359.99,
+      "preco_data": "10/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_986083-MLB118616792832_102026-E.webp",
+      "link_afiliado": "https://meli.la/1eahLDg",
+      "fonte": "mercadolivre",
+      "nota": "Extratora limpa sofá, colchão e tapete. Higienização a domicílio é serviço de ticket alto e recorrência boa."
+    },
+    {
+      "id": "shp-001",
+      "nome": "Mini Processador Elétrico 4 Lâminas 3L Moedor de Carne Tritura Verduras e Temperos",
+      "categoria": "alimentacao-bebidas",
+      "preco": 148.65,
+      "preco_data": "12/11/2026",
+      "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-7rfh4-m9ah4acu9mzt0f",
+      "link_afiliado": "https://s.shopee.com.br/gRkiuxwGG",
+      "fonte": "shopee",
+      "nota": "Processador pequeno para cozinha ou produção caseira. Mói carne, tritura tempero e legume — 3 litros atende lote pequeno."
+    },
+    {
+      "id": "shp-002",
+      "nome": "Descascador Elétrico Automático Portátil 127/220V — Alho, Uvas, Frutas e Legumes",
+      "categoria": "alimentacao-bebidas",
+      "preco": 52.99,
+      "preco_data": "12/11/2026",
+      "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-821f9-mh84rmlerk0c54",
+      "link_afiliado": "https://s.shopee.com.br/qlAvDxIvJ",
+      "fonte": "shopee",
+      "nota": "Descasca alho, uva e legume em escala que a mão não acompanha. Faz sentido para quem vende tempero pronto ou marmita."
+    },
+    {
+      "id": "ml-045",
+      "nome": "Máquina de Solda, Corte a Laser e Limpeza 4 em 1 — 1.500W 220V",
+      "categoria": "oficina-automotivo",
+      "preco": 44900,
+      "preco_data": "12/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_971106-MLB114601218326_082026-E.webp",
+      "link_afiliado": "https://meli.la/1KcXNDt",
+      "fonte": "mercadolivre"
+    },
+    {
+      "id": "ml-046",
+      "nome": "Máquina de Impressão Plana UV de Mesa Eufymake E1 (capinhas de celular, canecas, etc.)",
+      "categoria": "impressao-personalizacao",
+      "preco": 13474.97,
+      "preco_data": "12/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_680094-CBT118971274885_102026-E.webp",
+      "link_afiliado": "https://meli.la/2FDcPMY",
+      "fonte": "mercadolivre",
+      "nota": "Impressora UV de mesa imprime direto em capinha, caneca, acrílico e metal. Dispensa transfer, mas a tinta UV é o custo recorrente."
+    },
+    {
+      "id": "ml-047",
+      "nome": "Carregador Portátil para Carro Elétrico (Wallbox) MDFF 32A 7kW Cabo 5m",
+      "categoria": "oficina-automotivo",
+      "preco": 939.93,
+      "preco_data": "12/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_633561-MLA110969492755_042026-E.webp",
+      "link_afiliado": "https://meli.la/29g3WHf",
+      "fonte": "mercadolivre",
+      "nota": "Wallbox de 7kW para carregar carro elétrico em casa. Precisa de avaliação elétrica antes: nem toda instalação suporta a carga."
+    },
+    {
+      "id": "ml-048",
+      "nome": "Máquina de Fabricar Pregos (indústria)",
+      "categoria": "construcao-reforma",
+      "preco": 115000,
+      "preco_data": "12/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_785563-MLB115400093134_082026-E.webp",
+      "link_afiliado": "https://meli.la/2nnvELB",
+      "fonte": "mercadolivre"
+    },
+    {
+      "id": "ml-049",
+      "nome": "Usina de Reciclagem de Pneus (industrial completa)",
+      "categoria": "reciclagem",
+      "preco": 3450800,
+      "preco_data": "12/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_609792-MLB46278636940_062021-E.webp",
+      "link_afiliado": "https://meli.la/2SPP7Hz",
+      "fonte": "mercadolivre"
+    },
+    {
+      "id": "ml-050",
+      "nome": "Prensa Hidráulica Máquina Extratora de Óleo Automática (coco, chia, gergelim)",
+      "categoria": "alimentacao-bebidas",
+      "preco": 2646,
+      "preco_data": "12/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_626342-MLA96425726974_102025-E.webp",
+      "link_afiliado": "https://meli.la/1hyDDGZ",
+      "fonte": "mercadolivre",
+      "nota": "Prensa a frio extrai óleo de coco, chia, gergelim e amendoim. Óleo prensado a frio tem mercado em loja de produto natural."
+    },
+    {
+      "id": "ml-051",
+      "nome": "Máquina Datadora Hot Stamp Manual Cabeça de Cobre (acabamento dourado)",
+      "categoria": "impressao-personalizacao",
+      "preco": 345.99,
+      "preco_data": "17/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_793479-MLA111111992987_052026-E.webp",
+      "link_afiliado": "https://meli.la/1jsmTuU",
+      "fonte": "mercadolivre",
+      "nota": "Hot stamp dá acabamento dourado em cartão, convite e embalagem. Trabalho manual peça por peça, bom para volume pequeno e caro."
+    },
+    {
+      "id": "ml-052",
+      "nome": "Extrusora de Filamento 3D de Mesa para PET Reciclado 127/220V",
+      "categoria": "impressao-personalizacao",
+      "preco": 907.45,
+      "preco_data": "17/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_722003-CBT114519597342_082026-E.webp",
+      "link_afiliado": "https://meli.la/2PAMSC4",
+      "fonte": "mercadolivre",
+      "nota": "Transforma garrafa PET em filamento para impressora 3D. Reduz custo de insumo de quem já imprime em volume."
+    },
+    {
+      "id": "ml-053",
+      "nome": "Envasadora de Sachês Profills Linha TP 85 a 300 (água, suco)",
+      "categoria": "alimentacao-bebidas",
+      "preco": 64900,
+      "preco_data": "17/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_749287-MLB114185181914_082026-E.webp",
+      "link_afiliado": "https://meli.la/1xFAtsV",
+      "fonte": "mercadolivre"
+    },
+    {
+      "id": "ml-054",
+      "nome": "Envasadora Automática de Pouch para Sucos e Concentrados",
+      "categoria": "alimentacao-bebidas",
+      "preco": 310900,
+      "preco_data": "17/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_739012-MLB115662367251_082026-E.webp",
+      "link_afiliado": "https://meli.la/2uyc7go",
+      "fonte": "mercadolivre"
+    },
+    {
+      "id": "ml-055",
+      "nome": "Prensa de Tijolo Ecológico Solo-Cimento Semi-Automática (3.500/dia)",
+      "categoria": "construcao-reforma",
+      "preco": 35000,
+      "preco_data": "17/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_652889-MLB113732925432_072026-E.webp",
+      "link_afiliado": "https://meli.la/2v2VnNw",
+      "fonte": "mercadolivre"
+    },
+    {
+      "id": "ml-056",
+      "nome": "Seladora Industrial a Vácuo de Câmara 1 Barra 26cm RG-DZ260C",
+      "categoria": "alimentacao-bebidas",
+      "preco": 3989.99,
+      "preco_data": "17/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_988109-MLA99489574772_112025-E.webp",
+      "link_afiliado": "https://meli.la/1rXNhws",
+      "fonte": "mercadolivre",
+      "nota": "Seladora a vácuo de câmara é outro nível em relação às domésticas: prolonga validade de verdade e é o que permite vender congelado."
+    },
+    {
+      "id": "ml-057",
+      "nome": "Desidratador de Alimentos 8 Bandejas Aço Inox 400W",
+      "categoria": "alimentacao-bebidas",
+      "preco": 846,
+      "preco_data": "17/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_934876-MLA114968572554_082026-E.webp",
+      "link_afiliado": "https://meli.la/1H16HYc",
+      "fonte": "mercadolivre",
+      "nota": "Desidrata fruta, legume e tempero. Oito bandejas em inox dão volume para venda, não só uso próprio."
+    },
+    {
+      "id": "ml-058",
+      "nome": "Máquina de Salgados Empanadeira Inox 60g Compacta Print (nuggets, kibe)",
+      "categoria": "alimentacao-bebidas",
+      "preco": 3267.99,
+      "preco_data": "17/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_775851-MLB118253849083_092026-E.webp",
+      "link_afiliado": "https://meli.la/2BEkkK6",
+      "fonte": "mercadolivre",
+      "nota": "Empanadeira compacta para nugget, kibe e salgado. 60g por peça — faça a conta de quantas unidades por hora você precisa."
+    },
+    {
+      "id": "ml-059",
+      "nome": "Moedor de Carne Elétrico 2000W 220V com Embutidor de Linguiça",
+      "categoria": "alimentacao-bebidas",
+      "preco": 1037.99,
+      "preco_data": "17/11/2026",
+      "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_747417-MLB117657424588_102026-E.webp",
+      "link_afiliado": "https://meli.la/2eUjPyZ",
+      "fonte": "mercadolivre",
+      "nota": "Moedor com embutidor faz linguiça artesanal do início ao fim. 2000W aguenta produção pequena contínua."
+    },
+    {
+      "id": "shp-003",
+      "nome": "Chave de Impacto Parafusadeira Reforçada 1/2\" 21V Bivolt (afrouxa roda de carro)",
+      "categoria": "ferramentas-eletricas",
+      "preco": 190,
+      "preco_data": "18/11/2026",
+      "imagem": "https://down-br.img.susercontent.com/file/br-11134207-81z1k-mgc0vsihk2rp03",
+      "link_afiliado": "https://s.shopee.com.br/2LZyjoTxHm",
+      "fonte": "shopee",
+      "nota": "Afrouxa parafuso de roda e porca travada que chave de mão não vence. Bateria de 21V aguenta algumas trocas antes de recarregar."
+    },
+    {
+      "id": "shp-004",
+      "nome": "Maçarico Portátil 1300°C Recarregável com Chama Ajustável (Cozinha e Solda)",
+      "categoria": "ferramentas-eletricas",
+      "preco": 22.22,
+      "preco_data": "18/11/2026",
+      "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820lq-mslgr8rug9vqbb",
+      "link_afiliado": "https://s.shopee.com.br/2VtOw7TJwp",
+      "fonte": "shopee",
+      "nota": "Dá acabamento em comida, faz solda pequena e descola adesivo. Recarregável, dispensa botijão."
+    },
+    {
+      "id": "shp-005",
+      "nome": "Endoscópio Industrial HD com Tela — Câmera de Inspeção Cabo Flexível à Prova d'Água",
+      "categoria": "ferramentas-eletricas",
+      "preco": 183.4,
+      "preco_data": "18/11/2026",
+      "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820mh-mve3vl01k4ci7b",
+      "link_afiliado": "https://s.shopee.com.br/1LhRXyXlJc",
+      "fonte": "shopee",
+      "nota": "Enxerga dentro de parede, cano e motor sem precisar quebrar nada. Resolve diagnóstico que antes era no escuro."
+    },
+    {
+      "id": "shp-006",
+      "nome": "Compressor de Ar Portátil 5 em 1 — 150PSI + Jump Starter + Lanterna LED + SOS",
+      "categoria": "ferramentas-eletricas",
+      "preco": 257.26,
+      "preco_data": "18/11/2026",
+      "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820l5-modo0wpjz6rqff",
+      "link_afiliado": "https://s.shopee.com.br/1W0rkHX7yf",
+      "fonte": "shopee",
+      "nota": "Enche pneu e dá partida em bateria descarregada. Útil no próprio carro e em atendimento externo."
+    },
+    {
+      "id": "shp-007",
+      "nome": "Gabarito Afiador de Brocas Universal para Esmerilhadeira 125mm",
+      "categoria": "ferramentas-eletricas",
+      "preco": 24.5,
+      "preco_data": "18/11/2026",
+      "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820lb-mqj9i6kawd1e3f",
+      "link_afiliado": "https://s.shopee.com.br/1gKHwaWUdi",
+      "fonte": "shopee",
+      "nota": "Encaixa na esmerilhadeira que você já tem e recupera broca cega. Barato e evita a troca constante de jogo de brocas."
+    },
+    {
+      "id": "shp-008",
+      "nome": "Serra Sabre KINETX 68VF Brushless Sem Fio + 4 Lâminas + 2 Baterias (galho, cano, metal)",
+      "categoria": "ferramentas-eletricas",
+      "preco": 173.85,
+      "preco_data": "18/11/2026",
+      "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820lu-morxmy12aiv91b",
+      "link_afiliado": "https://s.shopee.com.br/30pfX4V4tk",
+      "fonte": "shopee",
+      "nota": "Corta galho, cano de PVC e metal fino. Sem fio, então trabalha onde não tem tomada — vem com duas baterias."
+    },
+    {
+      "id": "shp-009",
+      "nome": "Pistola de Pintura Sem Fio 2 Baterias — Pulverizador 1000ml (Parede, Madeira, Metal)",
+      "categoria": "ferramentas-eletricas",
+      "preco": 179.55,
+      "preco_data": "18/11/2026",
+      "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820lv-mvffhp7cii2q6a",
+      "link_afiliado": "https://s.shopee.com.br/3B95jNURYn",
+      "fonte": "shopee",
+      "nota": "Pinta parede, portão e móvel bem mais rápido que rolo. Exige diluir a tinta na viscosidade certa, senão entope."
+    },
+    {
+      "id": "shp-010",
+      "nome": "Pinador/Grampeador Pneumático MTX para Pinos de 10-50mm (marcenaria, reparos)",
+      "categoria": "ferramentas-eletricas",
+      "preco": 206.43,
+      "preco_data": "18/11/2026",
+      "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-820n4-mnoq0cv24g03fc",
+      "link_afiliado": "https://s.shopee.com.br/2gCp8SWLZi",
+      "fonte": "shopee",
+      "nota": "Prega sem martelo em marcenaria, rodapé e forro. Atenção: é pneumático, precisa de compressor de ar separado."
+    }
   ]
 }

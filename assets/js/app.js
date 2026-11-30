@@ -81,6 +81,7 @@
         preco_data: p.preco_data || '',
         imagem: p.imagem || '',
         link_afiliado: p.link_afiliado || '',
+        nota: p.nota || '',
         fonte: (p.fonte || 'mercadolivre').toLowerCase(),
       }));
       // (data de atualização removida — não exibimos mais no site)
@@ -174,6 +175,8 @@
     buy.href = p.link_afiliado || '#';
     buy.textContent = 'Ver Oferta →';
     price.textContent = priceRange(p.preco);
+    const note = node.querySelector('.card-note');
+    if (note && p.nota) { note.textContent = p.nota; note.hidden = false; }
     badge.textContent = srcLabel(p.fonte);
     badge.className = 'src-badge ' + srcClass(p.fonte);
 
@@ -431,6 +434,30 @@
         if (!grupo) return;
         e.preventDefault();
         goToGrupo(grupo);
+      });
+    });
+
+    // "Por onde começar": cada faixa aplica o filtro de preço e leva pro grid
+    $$('.start-tier').forEach(el => {
+      el.addEventListener('click', () => {
+        const min = el.dataset.min ? parseFloat(el.dataset.min) : null;
+        const max = el.dataset.max ? parseFloat(el.dataset.max) : null;
+        state.priceMin = min;
+        state.priceMax = max;
+        state.activeGrupo = 'todos';
+        state.activeCat = 'todas';
+        state.search = '';
+        qInput.value = '';
+        $('#priceMin').value = min ?? '';
+        $('#priceMax').value = max ?? '';
+        syncCatUI();
+        renderGrid();
+        const t = $('#shopTitle');
+        if (t) {
+          const label = el.querySelector('.tier-price')?.textContent?.trim();
+          t.textContent = label ? `Produtos de ${label}` : 'Produtos';
+        }
+        document.getElementById('ofertas')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
       });
     });
 
