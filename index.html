@@ -15,21 +15,11 @@
 
   <link rel="icon" type="image/png" href="assets/img/favicon.png" />
   <link rel="apple-touch-icon" href="assets/img/favicon.png" />
-  <link rel="stylesheet" href="assets/css/styles.css" />
+  <!-- O ?v= força o navegador a baixar o arquivo novo junto com o HTML novo.
+       Sem isso o navegador mistura HTML novo com CSS/JS velho e a página quebra.
+       SEMPRE aumente este número ao publicar uma alteração no CSS ou no JS. -->
+  <link rel="stylesheet" href="assets/css/styles.css?v=4" />
 
-  <!-- GOOGLE ANALYTICS 4 - desativado.
-       Para ligar: troque G-XXXXXXXXXX pelo ID de medicao do Analytics nas duas
-       linhas abaixo e apague as duas linhas marcadas com APAGUE ESTA LINHA.
-       Os eventos de clique em produto ja estao prontos no app.js. -->
-  <!-- APAGUE ESTA LINHA
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-XXXXXXXXXX');
-  </script>
-  APAGUE ESTA LINHA -->
 </head>
 <body>
 
@@ -273,7 +263,6 @@
     <div class="card-body">
       <span class="src-badge"></span>
       <h3 class="card-title"><a target="_blank" rel="sponsored nofollow noopener"></a></h3>
-      <p class="card-note" hidden></p>
       <div class="price-row">
         <span class="price"></span>
       </div>
@@ -282,6 +271,6 @@
   </article>
 </template>
 
-<script src="assets/js/app.js" defer></script>
+<script src="assets/js/app.js?v=4" defer></script>
 </body>
 </html>

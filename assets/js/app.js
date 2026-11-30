@@ -75,7 +75,6 @@
         preco_data: p.preco_data || '',
         imagem: p.imagem || '',
         link_afiliado: p.link_afiliado || '',
-        nota: p.nota || '',
         fonte: (p.fonte || 'mercadolivre').toLowerCase(),
       }));
       // (data de atualização removida — não exibimos mais no site)
@@ -158,25 +157,19 @@
     const price = node.querySelector('.price');
     const badge = node.querySelector('.src-badge');
 
-    img.src = p.imagem || 'assets/img/placeholder.svg';
-    img.alt = p.nome;
-    imgA.href = p.link_afiliado || '#';
-    title.textContent = p.nome;
-    title.href = p.link_afiliado || '#';
-    buy.href = p.link_afiliado || '#';
-    buy.textContent = 'Ver Oferta →';
-    price.textContent = priceRange(p.preco);
-    // A nota editorial só aparece na vitrine principal e nos industriais.
-    // Nos carrosséis o card é estreito e o texto deixava tudo pesado.
-    const note = node.querySelector('.card-note');
-    const mostraNota = origem === 'vitrine' || origem === 'industriais';
-    if (note && p.nota && mostraNota) { note.textContent = p.nota; note.hidden = false; }
-    badge.textContent = srcLabel(p.fonte);
-    badge.className = 'src-badge ' + srcClass(p.fonte);
+    if (img) { img.src = p.imagem || 'assets/img/placeholder.svg'; img.alt = p.nome; }
+    if (imgA) imgA.href = p.link_afiliado || '#';
+    if (title) { title.textContent = p.nome; title.href = p.link_afiliado || '#'; }
+    if (buy) { buy.href = p.link_afiliado || '#'; buy.textContent = 'Ver Oferta →'; }
+    if (price) price.textContent = priceRange(p.preco);
+    if (badge) {
+      badge.textContent = srcLabel(p.fonte);
+      badge.className = 'src-badge ' + srcClass(p.fonte);
+    }
 
     // Qualquer caminho até o anúncio conta como clique no produto
     [buy, title, imgA].forEach(el => {
-      el.addEventListener('click', () => trackClick(p, origem));
+      if (el) el.addEventListener('click', () => trackClick(p, origem));
     });
 
     return node;
