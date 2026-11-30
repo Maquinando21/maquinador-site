@@ -16,6 +16,26 @@
   <link rel="icon" type="image/png" href="assets/img/favicon.png" />
   <link rel="apple-touch-icon" href="assets/img/favicon.png" />
   <link rel="stylesheet" href="assets/css/styles.css" />
+
+  <!-- ============================================================
+       GOOGLE ANALYTICS 4
+       COMO ATIVAR:
+       1. Entre em https://analytics.google.com e crie uma propriedade
+       2. Copie o ID de medição (formato G-XXXXXXXXXX)
+       3. Troque G-XXXXXXXXXX nas DUAS linhas abaixo pelo seu ID
+       4. Descomente o bloco (apague o <!-- da linha de cima e o --> da de baixo)
+       Os eventos de clique em produto já estão programados no app.js
+       e começam a funcionar sozinhos assim que o ID estiver aqui.
+       ============================================================ -->
+  <!--
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+  -->
 </head>
 <body>
 
@@ -52,10 +72,28 @@
     </a>
   </section>
 
-  <!-- SEÇÃO 1: OFERTAS DO DIA - FERRAMENTAS (carrossel horizontal) -->
+  <!-- IDENTIDADE DO CANAL + DISCLOSURE -->
+  <section class="container author-strip">
+    <div class="author-card">
+      <img class="author-avatar" src="assets/img/favicon.png" alt="Canal Maquinando a Riqueza" width="64" height="64" />
+      <div class="author-info">
+        <p class="author-name">Indicações do canal <strong>Maquinando a Riqueza</strong></p>
+        <p class="author-sub">Alyson · +43 mil inscritos no YouTube · máquinas e ferramentas para gerar renda extra</p>
+      </div>
+      <a class="author-cta" href="https://www.youtube.com/@MaquinandoaRiqueza" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18"><path d="M23 12s0-3.9-.5-5.7a3 3 0 0 0-2.1-2.1C18.6 3.7 12 3.7 12 3.7s-6.6 0-8.4.5a3 3 0 0 0-2.1 2.1C1 8.1 1 12 1 12s0 3.9.5 5.7a3 3 0 0 0 2.1 2.1c1.8.5 8.4.5 8.4.5s6.6 0 8.4-.5a3 3 0 0 0 2.1-2.1c.5-1.8.5-5.7.5-5.7zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg>
+        Ver o canal
+      </a>
+    </div>
+    <p class="affiliate-notice">
+      <strong>Aviso:</strong> os links desta página são de afiliado. Se você comprar por eles, eu recebo uma comissão do Mercado Livre ou da Shopee — <strong>sem nenhum custo extra pra você</strong>. A compra, o pagamento e a entrega acontecem direto no site do vendedor.
+    </p>
+  </section>
+
+  <!-- SEÇÃO 1: FERRAMENTAS EM DESTAQUE (carrossel horizontal) -->
   <section class="container section-block" id="ofertas-dia">
     <header class="section-head">
-      <h2>Ofertas do Dia — Ferramentas</h2>
+      <h2>Ferramentas em Destaque</h2>
       <button type="button" class="see-all" data-grupo="ferramentas">Ver todas →</button>
     </header>
     <div class="carousel-wrap">
@@ -158,6 +196,18 @@
       <div id="grid" class="grid" aria-live="polite"></div>
     </div>
 
+  </section>
+
+  <!-- EQUIPAMENTOS INDUSTRIAIS - SOB COTAÇÃO -->
+  <section class="container section-block" id="industriais">
+    <header class="section-head">
+      <h2>Equipamentos Industriais</h2>
+      <span class="muted">Sob cotação com o vendedor</span>
+    </header>
+    <p class="industrial-note">
+      Máquinas de porte industrial que aparecem nos vídeos. Aqui a compra não é por impulso: envolve cotação, frete dedicado, instalação e normalmente financiamento. Use os links para falar com o vendedor e pedir proposta.
+    </p>
+    <div id="gridIndustriais" class="grid" aria-live="polite"></div>
   </section>
 
   <section class="container trust-strip-wrap">

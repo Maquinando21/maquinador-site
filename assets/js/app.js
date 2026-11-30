@@ -1,5 +1,9 @@
 (() => {
   const FAV_KEY = 'mar_favs_v1';
+  // Acima deste valor o produto sai da vitrine principal e vai pra seção
+  // "Equipamentos Industriais". Motivo: o cookie de afiliado do Mercado Livre
+  // dura 24h e compra industrial leva semanas — não converte nessa janela.
+  const INDUSTRIAL_MIN = 15000;
   const state = {
     products: [],
     categorias: [],
@@ -40,6 +44,25 @@
 
   const srcLabel = s => ({mercadolivre:'Mercado Livre', shopee:'Shopee', aliexpress:'AliExpress', outros:'Loja Oficial'}[s] || s);
   const srcClass = s => ({mercadolivre:'ml', shopee:'shopee', aliexpress:'aliexpress'}[s] || '');
+
+  const isIndustrial = p => typeof p.preco === 'number' && p.preco >= INDUSTRIAL_MIN;
+
+  // Dispara evento no Google Analytics quando alguém clica num produto.
+  // Fica inerte enquanto o GA não estiver configurado no index.html.
+  function trackClick(p, origem){
+    if (typeof window.gtag !== 'function') return;
+    window.gtag('event', 'select_item', {
+      item_list_name: origem,
+      items: [{
+        item_id: p.id,
+        item_name: p.nome,
+        item_category: p.categoria,
+        item_brand: p.fonte,
+        price: p.preco,
+        currency: 'BRL'
+      }]
+    });
+  }
 
   async function loadData(){
     try{
@@ -118,6 +141,8 @@
   function filtered(){
     const q = state.search.trim().toLowerCase();
     return state.products.filter(p => {
+      // Industriais têm seção própria; só aparecem na vitrine via busca direta
+      if (isIndustrial(p) && !q) return false;
       if (state.activeGrupo !== 'todos' && p.grupo !== state.activeGrupo) return false;
       if (state.activeCat !== 'todas' && p.categoria !== state.activeCat) return false;
       if (!state.sources.has(p.fonte)) return false;
@@ -129,7 +154,7 @@
     });
   }
 
-  function buildCard(p){
+  function buildCard(p, origem = 'vitrine'){
     const tpl = $('#cardTpl');
     const node = tpl.content.firstElementChild.cloneNode(true);
     node.dataset.id = p.id;
@@ -159,6 +184,11 @@
       toggleFav(p.id, fav);
     });
 
+    // Qualquer caminho até o anúncio conta como clique no produto
+    [buy, title, imgA].forEach(el => {
+      el.addEventListener('click', () => trackClick(p, origem));
+    });
+
     return node;
   }
 
@@ -182,8 +212,8 @@
     const list = items.slice(0, limit);
     grid.innerHTML = '';
     // Duplica os itens pra criar efeito de loop infinito
-    list.forEach(p => grid.appendChild(buildCard(p)));
-    list.forEach(p => grid.appendChild(buildCard(p)));
+    list.forEach(p => grid.appendChild(buildCard(p, elId)));
+    list.forEach(p => grid.appendChild(buildCard(p, elId)));
     // Oculta "Ver todas" se não houver mais produtos além do limite
     const section = grid.closest('.section-block');
     const seeAll = section?.querySelector('.see-all');
@@ -231,13 +261,31 @@
   }
 
   function renderFerramentasSection(){
-    const items = state.products.filter(p => p.grupo === 'ferramentas');
+    const items = state.products.filter(p => p.grupo === 'ferramentas' && !isIndustrial(p));
     renderCarousel('gridFerramentas', items, 6);
   }
 
   function renderMaisVendidosSection(){
-    const items = state.products.filter(p => p.grupo === 'maquinas');
+    // Só máquinas que fecham dentro da janela de 24h do cookie de afiliado,
+    // da mais barata pra mais cara (compra por impulso converte melhor)
+    const items = state.products
+      .filter(p => p.grupo === 'maquinas' && !isIndustrial(p))
+      .sort((a, b) => (a.preco ?? 0) - (b.preco ?? 0));
     renderCarousel('gridMaisVendidos', items, 6);
+  }
+
+  function renderIndustriaisSection(){
+    const grid = document.getElementById('gridIndustriais');
+    if (!grid) return;
+    const items = state.products
+      .filter(isIndustrial)
+      .sort((a, b) => (a.preco ?? 0) - (b.preco ?? 0));
+    grid.innerHTML = '';
+    if (!items.length){
+      document.getElementById('industriais')?.setAttribute('hidden', '');
+      return;
+    }
+    items.forEach(p => grid.appendChild(buildCard(p, 'industriais')));
   }
 
   function toggleFav(id, el){
@@ -433,6 +481,7 @@
     wireUI();
     renderFerramentasSection();
     renderMaisVendidosSection();
+    renderIndustriaisSection();
     renderGrid();
     updateShopTitle();
   })();
